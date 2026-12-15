@@ -1,0 +1,312 @@
+{
+ "step": "086b",
+ "title": "Noise-aware slip-mechanism test (supersedes step-086 discriminator; issues.md #106)",
+ "inputs": "results/step_b30_proper_time_slip.csv (same as step 086)",
+ "noise_model": "empirical out-of-cap residual pools per q-bin (control cohort)",
+ "cap_deg": 60.0,
+ "q0_median_incap": 3.69197608,
+ "bins": [
+  [
+   0.3,
+   1.2
+  ],
+  [
+   1.2,
+   2.2
+  ],
+  [
+   2.2,
+   12.0
+  ]
+ ],
+ "sigma_bins": {
+  "dres": [
+   0.006298374309519644,
+   0.0013836836666327316,
+   0.0003752682325099158
+  ],
+  "dtau": [
+   11.758640073931778,
+   6.613598978172637,
+   13.971639322819145
+  ]
+ },
+ "n_incap": 75,
+ "n_outofcap": 154,
+ "block1_legacy_invalidation": {
+  "n_injections_per_mechanism": 2000,
+  "observed_legacy_s_tau": -0.23334769205047623,
+  "observed_legacy_s_theta": -2.0318328689327165,
+  "injection": {
+   "angular": {
+    "true_s_theta": 0.0,
+    "legacy_s_theta_median": -0.41156803505535,
+    "legacy_s_theta_std": 0.2735757458729507,
+    "legacy_s_tau_median": -0.23339156004355013,
+    "legacy_s_tau_std": 0.1933450724179567,
+    "signed_s_theta_median": -0.719999999999998,
+    "signed_s_theta_std": 1.1244778422005488
+   },
+   "boundary": {
+    "true_s_theta": 0.5,
+    "legacy_s_theta_median": -0.21746149776600732,
+    "legacy_s_theta_std": 0.3218319764972632,
+    "legacy_s_tau_median": -0.22623141223055038,
+    "legacy_s_tau_std": 0.1996116796225017,
+    "signed_s_theta_median": -0.3999999999999977,
+    "signed_s_theta_std": 1.1553711784530556
+   },
+   "arc_epoch": {
+    "true_s_theta": -1.5,
+    "legacy_s_theta_median": -1.487246678438901,
+    "legacy_s_theta_std": 0.0935298186207782,
+    "legacy_s_tau_median": -0.22346807125982032,
+    "legacy_s_tau_std": 0.1894292113354505,
+    "signed_s_theta_median": -1.4799999999999986,
+    "signed_s_theta_std": 0.9405738537722604
+   },
+   "null": {
+    "true_s_theta": null,
+    "legacy_s_theta_median": -1.6144454150541714,
+    "legacy_s_theta_std": 0.528426065720536,
+    "legacy_s_tau_median": -0.23283326113555192,
+    "legacy_s_tau_std": 0.19286624840725186,
+    "signed_s_theta_median": -1.2399999999999984,
+    "signed_s_theta_std": 1.4138806738901284
+   }
+  },
+  "verdict": "Under pure noise (no mechanism), the step-086 positive-only estimator returns s_tau = -0.23 +/- 0.19 and s_theta = -1.61 +/- 0.53; the observed legacy values (s_tau = -0.233, s_theta = -2.03) sit inside the null distribution, and every injected mechanism returns the same s_tau ~ -0.2. The positive-only slopes therefore carry no discriminative information: both the 'flat => boundary' reading and the 'arc-epoch strongly excluded' reading in the v0.2 text were sign-selection artefacts. Withdrawn."
+ },
+ "block2_pattern_test": {
+  "angular_channel": {
+   "label": "angular channel dres (deg)",
+   "bins": [
+    [
+     0.3,
+     1.2
+    ],
+    [
+     1.2,
+     2.2
+    ],
+    [
+     2.2,
+     12.0
+    ]
+   ],
+   "bin_centers_q": [
+    1.02053946,
+    1.6308,
+    5.13372946
+   ],
+   "n_in": [
+    9,
+    15,
+    51
+   ],
+   "n_out": [
+    18,
+    27,
+    109
+   ],
+   "median_diff": [
+    -0.00040197139286016204,
+    -0.000583852495341014,
+    1.221275137099076e-05
+   ],
+   "sigma": [
+    0.002644001934255956,
+    0.0006892178309986384,
+    4.391716984850518e-05
+   ],
+   "cov": [
+    [
+     6.991095783138584e-06,
+     -4.295065744817242e-09,
+     1.0953107306020102e-09
+    ],
+    [
+     -4.295065744817242e-09,
+     4.750449708150004e-07,
+     -3.9071599141493917e-10
+    ],
+    [
+     1.0953107306020102e-09,
+     -3.9071599141493917e-10,
+     1.928814248214867e-09
+    ]
+   ],
+   "fits": {
+    "angular_constant": {
+     "chi2": 0.7691767896651767,
+     "dof": 2,
+     "p": 0.680730770851097
+    },
+    "null_zero": {
+     "chi2": 0.818063309745976,
+     "dof": 3,
+     "p": 0.845141828033277
+    },
+    "boundary": {
+     "chi2": 0.015143006326277351,
+     "dof": 1,
+     "p": 0.9020620223200024,
+     "amplitude": 0.0005758714371832534,
+     "offset": -0.0012926044744054584
+    },
+    "arc_epoch": {
+     "chi2": 0.09069755198838514,
+     "dof": 1,
+     "p": 0.7632922287512416,
+     "amplitude": -0.0012457962837983524,
+     "offset": 0.00011907913569158801
+    }
+   }
+  },
+  "tau_channel": {
+   "label": "time channel dtau (yr)",
+   "bins": [
+    [
+     0.3,
+     1.2
+    ],
+    [
+     1.2,
+     2.2
+    ],
+    [
+     2.2,
+     12.0
+    ]
+   ],
+   "bin_centers_q": [
+    1.02053946,
+    1.6308,
+    5.13372946
+   ],
+   "n_in": [
+    9,
+    15,
+    51
+   ],
+   "n_out": [
+    18,
+    27,
+    109
+   ],
+   "median_diff": [
+    -4.837241588258724,
+    14.22280234963182,
+    2.713860952548668
+   ],
+   "sigma": [
+    5.362810441427807,
+    4.708439869731932,
+    2.0462906932489497
+   ],
+   "cov": [
+    [
+     28.761173889380576,
+     -0.11062563035208312,
+     -0.04873934617898247
+    ],
+    [
+     -0.11062563035208312,
+     22.170514532608326,
+     0.060914841891428394
+    ],
+    [
+     -0.04873934617898247,
+     0.060914841891428394,
+     4.187514977025985
+    ]
+   ],
+   "fits": {
+    "angular_constant": {
+     "chi2": 7.750743279645135,
+     "dof": 2,
+     "p": 0.020746626168332005
+    },
+    "null_zero": {
+     "chi2": 11.697148593131393,
+     "dof": 3,
+     "p": 0.008495991885025478
+    },
+    "boundary": {
+     "chi2": 7.580541857581168,
+     "dof": 1,
+     "p": 0.005900170171415864,
+     "amplitude": -1.5117854754512123,
+     "offset": 6.525654894789118
+    },
+    "arc_epoch": {
+     "chi2": 7.585620608000839,
+     "dof": 1,
+     "p": 0.005883570516153402,
+     "amplitude": -2.4824553669800364,
+     "offset": 4.110301356952488
+    }
+   }
+  },
+  "tau_channel_sensitivity": {
+   "mechanism_pattern_span_tau_units_boundary": 0.0,
+   "mechanism_pattern_span_tau_units_angular": 3.7461449665830204,
+   "bin_sigma_tau": [
+    5.362810441427807,
+    4.708439869731932,
+    2.0462906932489497
+   ],
+   "statement": "At the observed median |dtau| amplitude, the angular mechanism's full bin-to-bin span in tau units (~3.7 yr) is below the per-bin uncertainties ([5.362810441427807, 4.708439869731932, 2.0462906932489497]), and the boundary mechanism is flat in tau units by construction; the tau channel therefore has no discriminative sensitivity at present noise, which is why the angular channel is primary."
+  }
+ },
+ "block3_signed_fit": {
+  "s_theta_observed": -0.8399999999999981,
+  "s_tau_observed": -0.03999999999999737,
+  "amplitude_dres_at_q0_deg": 0.0008888939153367285,
+  "bootstrap_covariance": [
+   [
+    0.107681603206413,
+    0.03182223647294594
+   ],
+   [
+    0.03182223647294594,
+    0.8763307030060135
+   ]
+  ],
+  "bootstrap_std": [
+   0.3281487516453674,
+   0.9361253671416097
+  ],
+  "injection_calibrated_p": {
+   "angular": {
+    "dist_median": -0.719999999999998,
+    "dist_std": 1.127147870334679,
+    "p_observed": 0.926
+   },
+   "boundary": {
+    "dist_median": -0.35999999999999766,
+    "dist_std": 1.1566927196105292,
+    "p_observed": 0.7345
+   },
+   "arc_epoch": {
+    "dist_median": -1.4799999999999986,
+    "dist_std": 0.9365109169678705,
+    "p_observed": 0.268
+   },
+   "null": {
+    "dist_median": -1.2399999999999984,
+    "dist_std": 1.4366193962215614,
+    "p_observed": 0.7525
+   }
+  }
+ },
+ "block4_sensitivity_forecast": {
+  "dchi2_boundary_vs_angular": 0.7540337833388994,
+  "dchi2_boundary_vs_arc_epoch": 0.07555454566210779,
+  "noise_reduction_for_2sigma_boundary_vs_angular": 2.3032156007514257,
+  "sample_multiplier_for_2sigma_boundary_vs_angular": 5.304802103544751,
+  "noise_reduction_for_2sigma_boundary_vs_arc": 7.276117378406445,
+  "sample_multiplier_for_2sigma_boundary_vs_arc": 52.941884104348276
+ },
+ "verdict": "The corrected, noise-aware analysis weakly favours the boundary reading without decisively selecting it. (i) The legacy positive-only discriminator is withdrawn: injection shows it returns s_tau ~ -0.2 for every mechanism and for pure noise. (ii) The control-subtracted q-bin pattern in the angular channel rises with perihelion distance in the boundary direction (pattern chi2: boundary 0.015, arc-epoch 0.091, angular-constant 0.769); boundary is the best-fit mechanism but all three remain statistically acceptable at current noise (p > 0.6). (iii) The signed exponent fit gives s_theta = -0.84; injection calibration shows this value is consistent with all mechanisms and with pure noise (p = angular: 0.93, boundary: 0.73, arc_epoch: 0.27, null: 0.75). (iv) Arc-epoch absorption is now the least-favoured reading on both corrected tests but is no longer 'strongly excluded' -- the v0.2 exclusion was an artefact of the invalid estimator. (v) A factor ~2.3 noise reduction (~x5 sample) separates boundary from a constant angular systematic at 2 sigma."
+}

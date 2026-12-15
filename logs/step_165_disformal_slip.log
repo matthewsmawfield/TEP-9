@@ -1,167 +1,167 @@
-[2026-10-17 16:46:27 UTC] [INFO    ] [STEP 165] LOGGER INITIALIZED: step_165_disformal_slip (Step 165)
-[2026-10-17 16:46:27 UTC] [DEBUG   ] [STEP 165] Log file: /Users/matthewsmawfield/www/Temporal Equivalence Principle/TEP-9/logs/step_165_disformal_slip.log
-[2026-10-17 16:46:27 UTC] [DEBUG   ] [STEP 165] Project root: /Users/matthewsmawfield/www/Temporal Equivalence Principle/TEP-9
-[2026-10-17 16:46:27 UTC] [DEBUG   ] [STEP 165] Start time (UTC): 2026-10-17T16:46:27.960433+00:00
-[2026-10-17 16:46:27 UTC] [INFO    ] [STEP 165] 
-[2026-10-17 16:46:27 UTC] [INFO    ] [STEP 165] STEP PURPOSE
-[2026-10-17 16:46:27 UTC] [INFO    ] [STEP 165] --------------------------------------------------------------------------------
-[2026-10-17 16:46:27 UTC] [INFO    ] [STEP 165]   step_165: canonical disformal transport benchmark and geometry controls.
-[2026-10-17 16:46:27 UTC] [INFO    ] [STEP 165]   Fits the step-065 unsigned equivalent-time amplitude using the positive-B
-[2026-10-17 16:46:27 UTC] [INFO    ] [STEP 165]   benchmark envelope b(u)=B0*u^2/(1+u^2)*exp(-u^4/(2*sigma_B^4)). The leading
-[2026-10-17 16:46:27 UTC] [INFO    ] [STEP 165]   connection term is integrated in a radial boundary layer. This is a scale
-[2026-10-17 16:46:27 UTC] [INFO    ] [STEP 165]   requirement, not a derived admissible normalization or field solution.
-[2026-10-17 16:46:27 UTC] [INFO    ] [STEP 165]   Per-comet radial speeds are computed from the residual cohort's inverse
-[2026-10-17 16:46:27 UTC] [INFO    ] [STEP 165]   semimajor axes and angular momenta at 250 AU. Spatial entry and exit directions
-[2026-10-17 16:46:27 UTC] [INFO    ] [STEP 165]   come from the published original/future conic planes. Near-parabolic orbits
-[2026-10-17 16:46:27 UTC] [INFO    ] [STEP 165]   cross near the same aphelion-side region; they are not antipodal. The previous
-[2026-10-17 16:46:27 UTC] [INFO    ] [STEP 165]   antipodal construction imposed generic odd-mode cancellation artificially.
-[2026-10-17 16:46:27 UTC] [INFO    ] [STEP 165]   The exploratory signed-dipole excursion G(theta)=cos(theta) has an even
-[2026-10-17 16:46:27 UTC] [INFO    ] [STEP 165]   quartic amplitude in the coincident-aphelion limit because the envelope is
-[2026-10-17 16:46:27 UTC] [INFO    ] [STEP 165]   even and the traversal gradient is squared. Offset dipoles and quadrupolar
-[2026-10-17 16:46:27 UTC] [INFO    ] [STEP 165]   profiles are retained as comparison cases. Shape correlations are conditional
-[2026-10-17 16:46:27 UTC] [INFO    ] [STEP 165]   on this model exploration, not calibrated discovery probabilities.
-[2026-10-17 16:46:27 UTC] [INFO    ] [STEP 165]   The signed transport and unsigned fitted statistic are stored separately.
-[2026-10-17 16:46:27 UTC] [INFO    ] [STEP 165]   Clock and one-crossing impulse comparisons are conditional diagnostics; the
-[2026-10-17 16:46:27 UTC] [INFO    ] [STEP 165]   full metric, trajectory and observation response remains to be validated.
-[2026-10-17 16:46:27 UTC] [INFO    ] [STEP 165] --------------------------------------------------------------------------------
-[2026-10-17 16:46:27 UTC] [INFO    ] [STEP 165] EXECUTION ENVIRONMENT: python 3.13.5 | macOS-26.5.1 | numpy 2.1.3 | scipy 1.14.1 | pandas 2.2.3 | astropy 7.1.1 | rebound 5.1.1 | matplotlib 3.9.2 | cpus 15
-[2026-10-17 16:46:27 UTC] [INFO    ] [STEP 165] SCRIPT: scripts/steps/step_165_disformal_slip.py
-[2026-10-17 16:46:27 UTC] [INFO    ] [STEP 165] SCRIPT SHA256: d0ba5327d2767480209b699fefc9aa02779408dad21a505f10e42495dbe21892
-[2026-10-17 16:46:27 UTC] [INFO    ] [STEP 165] SCRIPT SIZE: 31740 bytes
-[2026-10-17 16:46:27 UTC] [INFO    ] [STEP 165] ================================================================================
-[2026-10-17 16:46:27 UTC] [INFO    ] [STEP 165] Disformal transport: amplitude and spatial crossing geometry
-[2026-10-17 16:46:27 UTC] [INFO    ] [STEP 165] ================================================================================
-[2026-10-17 16:46:27 UTC] [INFO    ] [STEP 165] Loading data: step_b30_proper_time_slip.csv
-[2026-10-17 16:46:27 UTC] [DEBUG   ] [STEP 165]   Full path: /Users/matthewsmawfield/www/Temporal Equivalence Principle/TEP-9/results/step_b30_proper_time_slip.csv
-[2026-10-17 16:46:27 UTC] [DEBUG   ] [STEP 165]   Description: Residual slip, inverse semimajor axis and angular momentum
-[2026-10-17 16:46:28 UTC] [INFO    ] [STEP 165] cohort: 229 comets with residual slip, theta, crossing speed
-[2026-10-17 16:46:28 UTC] [INFO    ] [STEP 165] measured residual: pole 2.06 yr (n=107), midband -3.89 yr (n=122), contrast 5.94 yr
-[2026-10-17 16:46:32 UTC] [INFO    ] [STEP 165]   signed_dip|ell4: uniform cos1=8.51e-46 cos2=8.36e-30 | u_b(contrast) = 2.06e-04
-[2026-10-17 16:46:35 UTC] [INFO    ] [STEP 165]   signed_dip|ell8: uniform cos1=4.25e-46 cos2=4.18e-30 | u_b(contrast) = 2.49e-04
-[2026-10-17 16:46:39 UTC] [INFO    ] [STEP 165]   signed_dip|ell16: uniform cos1=2.13e-46 cos2=2.09e-30 | u_b(contrast) = 2.92e-04
-[2026-10-17 16:46:43 UTC] [INFO    ] [STEP 165]   signed_dip|ell32: uniform cos1=1.06e-46 cos2=1.05e-30 | u_b(contrast) = 3.47e-04
-[2026-10-17 16:46:47 UTC] [INFO    ] [STEP 165]   signed_dip|ell64: uniform cos1=5.32e-47 cos2=5.23e-31 | u_b(contrast) = 4.22e-04
-[2026-10-17 16:46:52 UTC] [INFO    ] [STEP 165]   iso|ell4: uniform cos1=2.64e-45 cos2=2.64e-45 | u_b(contrast) = nan
-[2026-10-17 16:46:55 UTC] [INFO    ] [STEP 165]   iso|ell8: uniform cos1=1.32e-45 cos2=1.32e-45 | u_b(contrast) = nan
-[2026-10-17 16:46:59 UTC] [INFO    ] [STEP 165]   iso|ell16: uniform cos1=6.61e-46 cos2=6.60e-46 | u_b(contrast) = nan
-[2026-10-17 16:47:03 UTC] [INFO    ] [STEP 165]   iso|ell32: uniform cos1=3.31e-46 cos2=3.30e-46 | u_b(contrast) = nan
-[2026-10-17 16:47:07 UTC] [INFO    ] [STEP 165]   iso|ell64: uniform cos1=1.65e-46 cos2=1.65e-46 | u_b(contrast) = nan
-[2026-10-17 16:47:11 UTC] [INFO    ] [STEP 165]   dip_a1|ell4: uniform cos1=1.17e-28 cos2=5.85e-29 | u_b(contrast) = 1.00e-04
-[2026-10-17 16:47:14 UTC] [INFO    ] [STEP 165]   dip_a1|ell8: uniform cos1=5.85e-29 cos2=2.92e-29 | u_b(contrast) = 1.19e-04
-[2026-10-17 16:47:18 UTC] [INFO    ] [STEP 165]   dip_a1|ell16: uniform cos1=2.93e-29 cos2=1.46e-29 | u_b(contrast) = 1.44e-04
-[2026-10-17 16:47:21 UTC] [INFO    ] [STEP 165]   dip_a1|ell32: uniform cos1=1.46e-29 cos2=7.31e-30 | u_b(contrast) = 1.68e-04
-[2026-10-17 16:47:25 UTC] [INFO    ] [STEP 165]   dip_a1|ell64: uniform cos1=7.31e-30 cos2=3.66e-30 | u_b(contrast) = 2.00e-04
-[2026-10-17 16:47:29 UTC] [INFO    ] [STEP 165]   dip_a2|ell4: uniform cos1=5.35e-28 cos2=3.34e-28 | u_b(contrast) = 6.82e-05
-[2026-10-17 16:47:33 UTC] [INFO    ] [STEP 165]   dip_a2|ell8: uniform cos1=2.68e-28 cos2=1.67e-28 | u_b(contrast) = 8.29e-05
-[2026-10-17 16:47:37 UTC] [INFO    ] [STEP 165]   dip_a2|ell16: uniform cos1=1.34e-28 cos2=8.36e-29 | u_b(contrast) = 9.65e-05
-[2026-10-17 16:47:40 UTC] [INFO    ] [STEP 165]   dip_a2|ell32: uniform cos1=6.69e-29 cos2=4.18e-29 | u_b(contrast) = 1.15e-04
-[2026-10-17 16:47:44 UTC] [INFO    ] [STEP 165]   dip_a2|ell64: uniform cos1=3.34e-29 cos2=2.09e-29 | u_b(contrast) = 1.39e-04
-[2026-10-17 16:47:49 UTC] [INFO    ] [STEP 165]   quad_P2|ell4: uniform cos1=8.43e-45 cos2=1.25e-28 | u_b(contrast) = 1.13e-04
-[2026-10-17 16:47:54 UTC] [INFO    ] [STEP 165]   quad_P2|ell8: uniform cos1=4.22e-45 cos2=6.23e-29 | u_b(contrast) = 1.35e-04
-[2026-10-17 16:47:57 UTC] [INFO    ] [STEP 165]   quad_P2|ell16: uniform cos1=2.11e-45 cos2=3.11e-29 | u_b(contrast) = 1.59e-04
-[2026-10-17 16:48:01 UTC] [INFO    ] [STEP 165]   quad_P2|ell32: uniform cos1=1.05e-45 cos2=1.56e-29 | u_b(contrast) = 1.92e-04
-[2026-10-17 16:48:05 UTC] [INFO    ] [STEP 165]   quad_P2|ell64: uniform cos1=5.27e-46 cos2=7.78e-30 | u_b(contrast) = 2.26e-04
-[2026-10-17 16:48:14 UTC] [INFO    ] [STEP 165] headline: {"morph": "signed_dip: excursion cos(theta); published conic spatial crossings", "ell_au": 8.0, "u_b_required": 0.0003, "harmonics_uniform": {"cos1": -1.724116514622971e-44, "cos2": 1.6656918771635097e-28}, "rho_pred_vs_resid": 0.1569, "p_pred_vs_resid": 0.017, "rho_in_cap": 0.0313, "p_in_cap": 0.79, "pred_pole_med": 6.1978, "pred_mid_med": 0.2535, "pred_mean_absorbed": 3.3793, "signed_transport_pole_med": -6.1978, "signed_transport_mid_med": -0.2535, "signed_transport_contrast": -5.9443, "roll_pole_med": 0.0001, "roll_mid_med": 0.0, "roll_cos1_uniform": 0.0, "measured_contrast_yr": 5.9443}
-[2026-10-17 16:48:14 UTC] [INFO    ] [STEP 165] admissibility ledger: {"galactic_ambient_u": 0.0, "ratio_vs_galactic": 358.9179, "solar_tracking_250AU_u": 0.0, "ratio_vs_solar": 6363797.2585}
-[2026-10-17 16:48:14 UTC] [INFO    ] [STEP 165]   conformal step 251 ppm = 63x sustained bound; formal shear impulse 8.57e+09 m/s = 2.4e+08 x conditional floor; clock-threshold benchmark 3.8e-07-2.4e-04 yr vs measured 5.9 yr
-[2026-10-17 16:48:20 UTC] [INFO    ] [STEP 165] Saving data: step_b131_disformal_slip.json
-[2026-10-17 16:48:20 UTC] [DEBUG   ] [STEP 165]   Full path: /Users/matthewsmawfield/www/Temporal Equivalence Principle/TEP-9/results/step_b131_disformal_slip.json
-[2026-10-17 16:48:20 UTC] [INFO    ] [STEP 165]   Output: step_b131_disformal_slip.json
-[2026-10-17 16:48:20 UTC] [INFO    ] [STEP 165] Saving data: step_b131_disformal_slip.csv
-[2026-10-17 16:48:20 UTC] [DEBUG   ] [STEP 165]   Full path: /Users/matthewsmawfield/www/Temporal Equivalence Principle/TEP-9/results/step_b131_disformal_slip.csv
-[2026-10-17 16:48:20 UTC] [INFO    ] [STEP 165]   Output: step_b131_disformal_slip.csv
-[2026-10-17 16:48:20 UTC] [INFO    ] [STEP 165] Saving data: step_b131_disformal_slip.png
-[2026-10-17 16:48:20 UTC] [DEBUG   ] [STEP 165]   Full path: /Users/matthewsmawfield/www/Temporal Equivalence Principle/TEP-9/results/figures/supplementary/step_b131_disformal_slip.png
-[2026-10-17 16:48:20 UTC] [INFO    ] [STEP 165]   Output: step_b131_disformal_slip.png
-[2026-10-17 16:48:20 UTC] [INFO    ] [STEP 165] outputs: /Users/matthewsmawfield/www/Temporal Equivalence Principle/TEP-9/results/step_b131_disformal_slip.json, /Users/matthewsmawfield/www/Temporal Equivalence Principle/TEP-9/results/step_b131_disformal_slip.csv, /Users/matthewsmawfield/www/Temporal Equivalence Principle/TEP-9/results/figures/supplementary/step_b131_disformal_slip.png
-[2026-10-17 16:48:20 UTC] [INFO    ] [STEP 165] 
-[2026-10-17 16:48:20 UTC] [INFO    ] [STEP 165] ================================================================================
-[2026-10-17 16:48:20 UTC] [INFO    ] [STEP 165] STEP SUMMARY: step_165_disformal_slip
-[2026-10-17 16:48:20 UTC] [INFO    ] [STEP 165] ================================================================================
-[2026-10-17 16:48:20 UTC] [INFO    ] [STEP 165] Step Number: 165
-[2026-10-17 16:48:20 UTC] [INFO    ] [STEP 165] Status: SUCCESS
-[2026-10-17 16:48:20 UTC] [INFO    ] [STEP 165] Duration: 1.87m
-[2026-10-17 16:48:20 UTC] [INFO    ] [STEP 165] Log Records Emitted: 83
-[2026-10-17 16:48:20 UTC] [INFO    ] [STEP 165] Output Files: 3
-[2026-10-17 16:48:20 UTC] [INFO    ] [STEP 165] Log file: /Users/matthewsmawfield/www/Temporal Equivalence Principle/TEP-9/logs/step_165_disformal_slip.log
-[2026-10-17 16:48:20 UTC] [INFO    ] [STEP 165] 
-[2026-10-17 16:48:20 UTC] [INFO    ] [STEP 165] Generated 3 output file(s):
-[2026-10-17 16:48:20 UTC] [INFO    ] [STEP 165]   • step_b131_disformal_slip.json: 18.59 KB [sha256 cd2f3a1de6c015f7]
-[2026-10-17 16:48:20 UTC] [INFO    ] [STEP 165]   • step_b131_disformal_slip.csv: 2.70 KB [sha256 f8678be81b8f53bc]
-[2026-10-17 16:48:20 UTC] [INFO    ] [STEP 165]   • step_b131_disformal_slip.png: 159.31 KB [sha256 7aa3ffad7367754f]
-[2026-10-17 16:48:20 UTC] [INFO    ] [STEP 165] 
-[2026-10-17 16:48:20 UTC] [INFO    ] [STEP 165]   RESULT SNAPSHOT [step_b131_disformal_slip.json]:
-[2026-10-17 16:48:20 UTC] [INFO    ] [STEP 165]     constants:
-[2026-10-17 16:48:20 UTC] [INFO    ] [STEP 165]       B0 = 0.0032
-[2026-10-17 16:48:20 UTC] [INFO    ] [STEP 165]       B0_excluded_reference = -0.0032
-[2026-10-17 16:48:20 UTC] [INFO    ] [STEP 165]       R_H_m = 1.3207048e+26
-[2026-10-17 16:48:20 UTC] [INFO    ] [STEP 165]       H0 = 2.27e-18
-[2026-10-17 16:48:20 UTC] [INFO    ] [STEP 165]       r_b_AU = 250
-[2026-10-17 16:48:20 UTC] [INFO    ] [STEP 165]       cap_deg = 60
-[2026-10-17 16:48:20 UTC] [INFO    ] [STEP 165]     inputs [n=5]
-[2026-10-17 16:48:20 UTC] [INFO    ] [STEP 165]     crossing_geometry:
-[2026-10-17 16:48:20 UTC] [INFO    ] [STEP 165]       approximation = Published original/future two-body conics at 250 AU; not full metric trajectories
-[2026-10-17 16:48:20 UTC] [INFO    ] [STEP 165]       median_separation_deg = 28.00501
-[2026-10-17 16:48:20 UTC] [INFO    ] [STEP 165]       min_separation_deg = 5.8884762
-[2026-10-17 16:48:20 UTC] [INFO    ] [STEP 165]       max_separation_deg = 54.938365
-[2026-10-17 16:48:20 UTC] [INFO    ] [STEP 165]       profile_selection = Exploratory signed-dipole excursion; not an independently calibrated profile
-[2026-10-17 16:48:20 UTC] [INFO    ] [STEP 165]       note = Spatial entry and exit are not generally antipodal. Uniform-grid harmonics use the coin...
-[2026-10-17 16:48:20 UTC] [INFO    ] [STEP 165]     crossing_geometry.field_axis_ecliptic_deg [n=2]: median=10.5 min=-13 max=34
-[2026-10-17 16:48:20 UTC] [INFO    ] [STEP 165]     velocity_provenance:
-[2026-10-17 16:48:20 UTC] [INFO    ] [STEP 165]       source = step_b30 aa_back and h; two-body radial vis-viva
-[2026-10-17 16:48:20 UTC] [INFO    ] [STEP 165]       radius_AU = 250
-[2026-10-17 16:48:20 UTC] [INFO    ] [STEP 165]       n_comets = 229
-[2026-10-17 16:48:20 UTC] [INFO    ] [STEP 165]       n_imputed = 0
-[2026-10-17 16:48:20 UTC] [INFO    ] [STEP 165]       median_AU_yr = 0.55608494
-[2026-10-17 16:48:20 UTC] [INFO    ] [STEP 165]       note = Replaces failed exact-name join to a 100-AU total-speed table; no fallback speeds.
-[2026-10-17 16:48:20 UTC] [INFO    ] [STEP 165]     anchors:
-[2026-10-17 16:48:20 UTC] [INFO    ] [STEP 165]       Newtonian_tracking_250AU = 3.9479966e-11
-[2026-10-17 16:48:20 UTC] [INFO    ] [STEP 165]       Galactic_ambient = 7e-07
-[2026-10-17 16:48:20 UTC] [INFO    ] [STEP 165]       solar_surface = 2.1e-06
-[2026-10-17 16:48:20 UTC] [INFO    ] [STEP 165]       required_u_b_signed_dip_ell8 = 0.0002512425
-[2026-10-17 16:48:20 UTC] [INFO    ] [STEP 165]       cosmological_ambient = 0.75
-[2026-10-17 16:48:20 UTC] [INFO    ] [STEP 165]     headline:
-[2026-10-17 16:48:20 UTC] [INFO    ] [STEP 165]       morph = signed_dip: excursion cos(theta); published conic spatial crossings
-[2026-10-17 16:48:20 UTC] [INFO    ] [STEP 165]       ell_au = 8
-[2026-10-17 16:48:20 UTC] [INFO    ] [STEP 165]       u_b_required = 0.0002512425
-[2026-10-17 16:48:20 UTC] [INFO    ] [STEP 165]       rho_pred_vs_resid = 0.15690646
-[2026-10-17 16:48:20 UTC] [INFO    ] [STEP 165]       p_pred_vs_resid = 0.016991504
-[2026-10-17 16:48:20 UTC] [INFO    ] [STEP 165]       rho_in_cap = 0.031266003
-[2026-10-17 16:48:20 UTC] [INFO    ] [STEP 165]       p_in_cap = 0.79001683
-[2026-10-17 16:48:20 UTC] [INFO    ] [STEP 165]       pred_pole_med = 6.1978218
-[2026-10-17 16:48:20 UTC] [INFO    ] [STEP 165]       pred_mid_med = 0.25349645
-[2026-10-17 16:48:20 UTC] [INFO    ] [STEP 165]       pred_mean_absorbed = 3.379295
-[2026-10-17 16:48:20 UTC] [INFO    ] [STEP 165]       signed_transport_pole_med = -6.1978218
-[2026-10-17 16:48:20 UTC] [INFO    ] [STEP 165]       signed_transport_mid_med = -0.25349645
-[2026-10-17 16:48:20 UTC] [INFO    ] [STEP 165]       signed_transport_contrast = -5.9443253
-[2026-10-17 16:48:20 UTC] [INFO    ] [STEP 165]       roll_pole_med = 6.5581239e-05
-[2026-10-17 16:48:20 UTC] [INFO    ] [STEP 165]       roll_mid_med = 1.3961458e-05
-[2026-10-17 16:48:20 UTC] [INFO    ] [STEP 165]       roll_cos1_uniform = 0
-[2026-10-17 16:48:20 UTC] [INFO    ] [STEP 165]       measured_contrast_yr = 5.9443253
-[2026-10-17 16:48:20 UTC] [INFO    ] [STEP 165]     headline.harmonics_uniform:
-[2026-10-17 16:48:20 UTC] [INFO    ] [STEP 165]       cos1 = -1.7241165e-44
-[2026-10-17 16:48:20 UTC] [INFO    ] [STEP 165]       cos2 = 1.6656919e-28
-[2026-10-17 16:48:20 UTC] [INFO    ] [STEP 165]     tracking_baseline:
-[2026-10-17 16:48:20 UTC] [INFO    ] [STEP 165]       u_b = 3.9479966e-11
-[2026-10-17 16:48:20 UTC] [INFO    ] [STEP 165]       pred_contrast_s = 1.1438636e-19
-[2026-10-17 16:48:20 UTC] [INFO    ] [STEP 165]       statement = potential-tracking amplitude under-produces the measured slip by ~24 orders -- a genuin...
-[2026-10-17 16:48:20 UTC] [INFO    ] [STEP 165]     scan.signed_dip|ell4:
-[2026-10-17 16:48:20 UTC] [INFO    ] [STEP 165]       tag = signed_dip|ell4
-[2026-10-17 16:48:20 UTC] [INFO    ] [STEP 165]       ... (snapshot truncated; full values in JSON)
-[2026-10-17 16:48:20 UTC] [INFO    ] [STEP 165] ================================================================================
-[2026-10-17 16:48:20 UTC] [INFO    ] [STEP 165] STEP 165 COMPLETE: SUCCESS
-[2026-10-17 16:48:20 UTC] [INFO    ] [STEP 165] Provenance data saved to /Users/matthewsmawfield/www/Temporal Equivalence Principle/TEP-9/results/provenance/step_165_disformal_slip_provenance.json
-[2026-10-17 16:48:20 UTC] [INFO    ] [STEP 165] 
-[2026-10-17 16:48:20 UTC] [INFO    ] [STEP 165] ================================================================================
-[2026-10-17 16:48:20 UTC] [INFO    ] [STEP 165] EXECUTIVE SUMMARY
-[2026-10-17 16:48:20 UTC] [INFO    ] [STEP 165] ================================================================================
-[2026-10-17 16:48:20 UTC] [INFO    ] [STEP 165] Step: step_165_disformal_slip (Step 165)
-[2026-10-17 16:48:20 UTC] [INFO    ] [STEP 165] Status: SUCCESS
-[2026-10-17 16:48:20 UTC] [INFO    ] [STEP 165] Duration: 1.87m
-[2026-10-17 16:48:20 UTC] [INFO    ] [STEP 165] Log Records: 153
-[2026-10-17 16:48:20 UTC] [INFO    ] [STEP 165] Output Files: 3
-[2026-10-17 16:48:20 UTC] [INFO    ] [STEP 165] Key Outputs:
-[2026-10-17 16:48:20 UTC] [INFO    ] [STEP 165]   - step_b131_disformal_slip.json (18.59 KB)
-[2026-10-17 16:48:20 UTC] [INFO    ] [STEP 165]   - step_b131_disformal_slip.csv (2.70 KB)
-[2026-10-17 16:48:20 UTC] [INFO    ] [STEP 165]   - step_b131_disformal_slip.png (159.31 KB)
-[2026-10-17 16:48:20 UTC] [INFO    ] [STEP 165] ================================================================================
+[2026-12-15 14:22:22 UTC] [INFO    ] [STEP 165] LOGGER INITIALIZED: step_165_disformal_slip (Step 165)
+[2026-12-15 14:22:22 UTC] [DEBUG   ] [STEP 165] Log file: /Users/matthewsmawfield/www/Temporal Equivalence Principle/TEP-9/logs/step_165_disformal_slip.log
+[2026-12-15 14:22:22 UTC] [DEBUG   ] [STEP 165] Project root: /Users/matthewsmawfield/www/Temporal Equivalence Principle/TEP-9
+[2026-12-15 14:22:22 UTC] [DEBUG   ] [STEP 165] Start time (UTC): 2026-12-15T14:22:22.809572+00:00
+[2026-12-15 14:22:22 UTC] [INFO    ] [STEP 165] 
+[2026-12-15 14:22:22 UTC] [INFO    ] [STEP 165] STEP PURPOSE
+[2026-12-15 14:22:22 UTC] [INFO    ] [STEP 165] --------------------------------------------------------------------------------
+[2026-12-15 14:22:22 UTC] [INFO    ] [STEP 165]   step_165: canonical disformal transport benchmark and geometry controls.
+[2026-12-15 14:22:22 UTC] [INFO    ] [STEP 165]   Fits the step-065 unsigned equivalent-time amplitude using the positive-B
+[2026-12-15 14:22:22 UTC] [INFO    ] [STEP 165]   benchmark envelope b(u)=B0*u^2/(1+u^2)*exp(-u^4/(2*sigma_B^4)). The leading
+[2026-12-15 14:22:22 UTC] [INFO    ] [STEP 165]   connection term is integrated in a radial boundary layer. This is a scale
+[2026-12-15 14:22:22 UTC] [INFO    ] [STEP 165]   requirement, not a derived admissible normalization or field solution.
+[2026-12-15 14:22:22 UTC] [INFO    ] [STEP 165]   Per-comet radial speeds are computed from the residual cohort's inverse
+[2026-12-15 14:22:22 UTC] [INFO    ] [STEP 165]   semimajor axes and angular momenta at 250 AU. Spatial entry and exit directions
+[2026-12-15 14:22:22 UTC] [INFO    ] [STEP 165]   come from the published original/future conic planes. Near-parabolic orbits
+[2026-12-15 14:22:22 UTC] [INFO    ] [STEP 165]   cross near the same aphelion-side region; they are not antipodal. The previous
+[2026-12-15 14:22:22 UTC] [INFO    ] [STEP 165]   antipodal construction imposed generic odd-mode cancellation artificially.
+[2026-12-15 14:22:22 UTC] [INFO    ] [STEP 165]   The exploratory signed-dipole excursion G(theta)=cos(theta) has an even
+[2026-12-15 14:22:22 UTC] [INFO    ] [STEP 165]   quartic amplitude in the coincident-aphelion limit because the envelope is
+[2026-12-15 14:22:22 UTC] [INFO    ] [STEP 165]   even and the traversal gradient is squared. Offset dipoles and quadrupolar
+[2026-12-15 14:22:22 UTC] [INFO    ] [STEP 165]   profiles are retained as comparison cases. Shape correlations are conditional
+[2026-12-15 14:22:22 UTC] [INFO    ] [STEP 165]   on this model exploration, not calibrated discovery probabilities.
+[2026-12-15 14:22:22 UTC] [INFO    ] [STEP 165]   The signed transport and unsigned fitted statistic are stored separately.
+[2026-12-15 14:22:22 UTC] [INFO    ] [STEP 165]   Clock and one-crossing impulse comparisons are conditional diagnostics; the
+[2026-12-15 14:22:22 UTC] [INFO    ] [STEP 165]   full metric, trajectory and observation response remains to be validated.
+[2026-12-15 14:22:22 UTC] [INFO    ] [STEP 165] --------------------------------------------------------------------------------
+[2026-12-15 14:22:22 UTC] [INFO    ] [STEP 165] EXECUTION ENVIRONMENT: python 3.13.5 | macOS-26.5.1 | numpy 2.1.3 | scipy 1.18.1 | pandas 2.2.3 | astropy 8.0.3 | rebound 5.1.1 | matplotlib 3.9.2 | cpus 15
+[2026-12-15 14:22:22 UTC] [INFO    ] [STEP 165] SCRIPT: scripts/steps/step_165_disformal_slip.py
+[2026-12-15 14:22:22 UTC] [INFO    ] [STEP 165] SCRIPT SHA256: 1d3277f2e74b0893b4fa12d8bf1efd591195a3a83191651d038ec13038499145
+[2026-12-15 14:22:22 UTC] [INFO    ] [STEP 165] SCRIPT SIZE: 34653 bytes
+[2026-12-15 14:22:22 UTC] [INFO    ] [STEP 165] ================================================================================
+[2026-12-15 14:22:22 UTC] [INFO    ] [STEP 165] Disformal transport: amplitude and spatial crossing geometry
+[2026-12-15 14:22:22 UTC] [INFO    ] [STEP 165] ================================================================================
+[2026-12-15 14:22:22 UTC] [INFO    ] [STEP 165] Loading data: step_b30_proper_time_slip.csv
+[2026-12-15 14:22:22 UTC] [DEBUG   ] [STEP 165]   Full path: /Users/matthewsmawfield/www/Temporal Equivalence Principle/TEP-9/results/step_b30_proper_time_slip.csv
+[2026-12-15 14:22:22 UTC] [DEBUG   ] [STEP 165]   Description: Residual slip, inverse semimajor axis and angular momentum
+[2026-12-15 14:22:23 UTC] [INFO    ] [STEP 165] cohort: 229 comets with residual slip, theta, crossing speed
+[2026-12-15 14:22:23 UTC] [INFO    ] [STEP 165] measured residual: pole 2.06 yr (n=107), midband -3.89 yr (n=122), contrast 5.94 yr
+[2026-12-15 14:22:45 UTC] [INFO    ] [STEP 165]   signed_dip|ell4: uniform cos1=8.51e-46 cos2=8.36e-30 | u_b(contrast) = 2.06e-04
+[2026-12-15 14:23:07 UTC] [INFO    ] [STEP 165]   signed_dip|ell8: uniform cos1=4.25e-46 cos2=4.18e-30 | u_b(contrast) = 2.49e-04
+[2026-12-15 14:23:32 UTC] [INFO    ] [STEP 165]   signed_dip|ell16: uniform cos1=2.13e-46 cos2=2.09e-30 | u_b(contrast) = 2.92e-04
+[2026-12-15 14:24:03 UTC] [INFO    ] [STEP 165]   signed_dip|ell32: uniform cos1=1.06e-46 cos2=1.05e-30 | u_b(contrast) = 3.47e-04
+[2026-12-15 14:24:34 UTC] [INFO    ] [STEP 165]   signed_dip|ell64: uniform cos1=5.32e-47 cos2=5.23e-31 | u_b(contrast) = 4.22e-04
+[2026-12-15 14:25:02 UTC] [INFO    ] [STEP 165]   iso|ell4: uniform cos1=2.64e-45 cos2=2.64e-45 | u_b(contrast) = nan
+[2026-12-15 14:25:33 UTC] [INFO    ] [STEP 165]   iso|ell8: uniform cos1=1.32e-45 cos2=1.32e-45 | u_b(contrast) = nan
+[2026-12-15 14:26:07 UTC] [INFO    ] [STEP 165]   iso|ell16: uniform cos1=6.61e-46 cos2=6.60e-46 | u_b(contrast) = nan
+[2026-12-15 14:26:42 UTC] [INFO    ] [STEP 165]   iso|ell32: uniform cos1=3.31e-46 cos2=3.30e-46 | u_b(contrast) = nan
+[2026-12-15 14:27:13 UTC] [INFO    ] [STEP 165]   iso|ell64: uniform cos1=1.65e-46 cos2=1.65e-46 | u_b(contrast) = nan
+[2026-12-15 14:27:34 UTC] [INFO    ] [STEP 165]   dip_a1|ell4: uniform cos1=1.17e-28 cos2=5.85e-29 | u_b(contrast) = 1.00e-04
+[2026-12-15 14:28:03 UTC] [INFO    ] [STEP 165]   dip_a1|ell8: uniform cos1=5.85e-29 cos2=2.92e-29 | u_b(contrast) = 1.19e-04
+[2026-12-15 14:28:35 UTC] [INFO    ] [STEP 165]   dip_a1|ell16: uniform cos1=2.93e-29 cos2=1.46e-29 | u_b(contrast) = 1.44e-04
+[2026-12-15 14:29:02 UTC] [INFO    ] [STEP 165]   dip_a1|ell32: uniform cos1=1.46e-29 cos2=7.31e-30 | u_b(contrast) = 1.68e-04
+[2026-12-15 14:29:30 UTC] [INFO    ] [STEP 165]   dip_a1|ell64: uniform cos1=7.31e-30 cos2=3.66e-30 | u_b(contrast) = 2.00e-04
+[2026-12-15 14:29:56 UTC] [INFO    ] [STEP 165]   dip_a2|ell4: uniform cos1=5.35e-28 cos2=3.34e-28 | u_b(contrast) = 6.82e-05
+[2026-12-15 14:30:25 UTC] [INFO    ] [STEP 165]   dip_a2|ell8: uniform cos1=2.68e-28 cos2=1.67e-28 | u_b(contrast) = 8.29e-05
+[2026-12-15 14:30:54 UTC] [INFO    ] [STEP 165]   dip_a2|ell16: uniform cos1=1.34e-28 cos2=8.36e-29 | u_b(contrast) = 9.65e-05
+[2026-12-15 14:31:20 UTC] [INFO    ] [STEP 165]   dip_a2|ell32: uniform cos1=6.69e-29 cos2=4.18e-29 | u_b(contrast) = 1.15e-04
+[2026-12-15 14:31:47 UTC] [INFO    ] [STEP 165]   dip_a2|ell64: uniform cos1=3.34e-29 cos2=2.09e-29 | u_b(contrast) = 1.39e-04
+[2026-12-15 14:32:07 UTC] [INFO    ] [STEP 165]   quad_P2|ell4: uniform cos1=8.43e-45 cos2=1.25e-28 | u_b(contrast) = 1.13e-04
+[2026-12-15 14:32:35 UTC] [INFO    ] [STEP 165]   quad_P2|ell8: uniform cos1=4.22e-45 cos2=6.23e-29 | u_b(contrast) = 1.35e-04
+[2026-12-15 14:33:00 UTC] [INFO    ] [STEP 165]   quad_P2|ell16: uniform cos1=2.11e-45 cos2=3.11e-29 | u_b(contrast) = 1.59e-04
+[2026-12-15 14:33:27 UTC] [INFO    ] [STEP 165]   quad_P2|ell32: uniform cos1=1.05e-45 cos2=1.56e-29 | u_b(contrast) = 1.92e-04
+[2026-12-15 14:33:54 UTC] [INFO    ] [STEP 165]   quad_P2|ell64: uniform cos1=5.27e-46 cos2=7.78e-30 | u_b(contrast) = 2.26e-04
+[2026-12-15 14:34:57 UTC] [INFO    ] [STEP 165] headline: {"morph": "signed_dip: excursion cos(theta); published conic spatial crossings", "ell_au": 8.0, "u_b_required": 0.0003, "harmonics_uniform": {"cos1": -1.724116514622971e-44, "cos2": 1.6656918771635097e-28}, "rho_pred_vs_resid": 0.1569, "p_pred_vs_resid": 0.017, "rho_in_cap": 0.0313, "p_in_cap": 0.79, "pred_pole_med": 6.1978, "pred_mid_med": 0.2535, "pred_mean_absorbed": 3.3793, "signed_transport_pole_med": -6.1978, "signed_transport_mid_med": -0.2535, "signed_transport_contrast": -5.9443, "roll_pole_med": 0.0001, "roll_mid_med": 0.0, "roll_cos1_uniform": 0.0, "measured_contrast_yr": 5.9443}
+[2026-12-15 14:35:02 UTC] [INFO    ] [STEP 165] admissibility ledger: {"galactic_ambient_u": 0.0, "ratio_vs_galactic": 358.9179, "solar_tracking_250AU_u": 0.0, "ratio_vs_solar": 6363797.2585}
+[2026-12-15 14:35:02 UTC] [INFO    ] [STEP 165]   conformal step 251 ppm = 63x sustained bound; formal shear impulse 8.57e+09 m/s = 2.4e+08 x conditional floor; clock-threshold benchmark 3.8e-07-2.4e-04 yr vs measured 5.9 yr
+[2026-12-15 14:35:39 UTC] [INFO    ] [STEP 165] Saving data: step_b131_disformal_slip.json
+[2026-12-15 14:35:39 UTC] [DEBUG   ] [STEP 165]   Full path: /Users/matthewsmawfield/www/Temporal Equivalence Principle/TEP-9/results/step_b131_disformal_slip.json
+[2026-12-15 14:35:39 UTC] [INFO    ] [STEP 165]   Output: step_b131_disformal_slip.json
+[2026-12-15 14:35:39 UTC] [INFO    ] [STEP 165] Saving data: step_b131_disformal_slip.csv
+[2026-12-15 14:35:39 UTC] [DEBUG   ] [STEP 165]   Full path: /Users/matthewsmawfield/www/Temporal Equivalence Principle/TEP-9/results/step_b131_disformal_slip.csv
+[2026-12-15 14:35:39 UTC] [INFO    ] [STEP 165]   Output: step_b131_disformal_slip.csv
+[2026-12-15 14:35:39 UTC] [INFO    ] [STEP 165] Saving data: step_b131_disformal_slip.png
+[2026-12-15 14:35:39 UTC] [DEBUG   ] [STEP 165]   Full path: /Users/matthewsmawfield/www/Temporal Equivalence Principle/TEP-9/results/figures/supplementary/step_b131_disformal_slip.png
+[2026-12-15 14:35:39 UTC] [INFO    ] [STEP 165]   Output: step_b131_disformal_slip.png
+[2026-12-15 14:35:39 UTC] [INFO    ] [STEP 165] outputs: /Users/matthewsmawfield/www/Temporal Equivalence Principle/TEP-9/results/step_b131_disformal_slip.json, /Users/matthewsmawfield/www/Temporal Equivalence Principle/TEP-9/results/step_b131_disformal_slip.csv, /Users/matthewsmawfield/www/Temporal Equivalence Principle/TEP-9/results/figures/supplementary/step_b131_disformal_slip.png
+[2026-12-15 14:35:39 UTC] [INFO    ] [STEP 165] 
+[2026-12-15 14:35:39 UTC] [INFO    ] [STEP 165] ================================================================================
+[2026-12-15 14:35:39 UTC] [INFO    ] [STEP 165] STEP SUMMARY: step_165_disformal_slip
+[2026-12-15 14:35:39 UTC] [INFO    ] [STEP 165] ================================================================================
+[2026-12-15 14:35:39 UTC] [INFO    ] [STEP 165] Step Number: 165
+[2026-12-15 14:35:39 UTC] [INFO    ] [STEP 165] Status: SUCCESS
+[2026-12-15 14:35:39 UTC] [INFO    ] [STEP 165] Duration: 13.27m
+[2026-12-15 14:35:39 UTC] [INFO    ] [STEP 165] Log Records Emitted: 83
+[2026-12-15 14:35:39 UTC] [INFO    ] [STEP 165] Output Files: 3
+[2026-12-15 14:35:39 UTC] [INFO    ] [STEP 165] Log file: /Users/matthewsmawfield/www/Temporal Equivalence Principle/TEP-9/logs/step_165_disformal_slip.log
+[2026-12-15 14:35:39 UTC] [INFO    ] [STEP 165] 
+[2026-12-15 14:35:39 UTC] [INFO    ] [STEP 165] Generated 3 output file(s):
+[2026-12-15 14:35:39 UTC] [INFO    ] [STEP 165]   • step_b131_disformal_slip.json: 19.76 KB [sha256 f187785fe6ba9fde]
+[2026-12-15 14:35:39 UTC] [INFO    ] [STEP 165]   • step_b131_disformal_slip.csv: 2.70 KB [sha256 f8678be81b8f53bc]
+[2026-12-15 14:35:39 UTC] [INFO    ] [STEP 165]   • step_b131_disformal_slip.png: 160.60 KB [sha256 29c479c410766520]
+[2026-12-15 14:35:39 UTC] [INFO    ] [STEP 165] 
+[2026-12-15 14:35:39 UTC] [INFO    ] [STEP 165]   RESULT SNAPSHOT [step_b131_disformal_slip.json]:
+[2026-12-15 14:35:39 UTC] [INFO    ] [STEP 165]     constants:
+[2026-12-15 14:35:39 UTC] [INFO    ] [STEP 165]       B0 = 0.0032
+[2026-12-15 14:35:39 UTC] [INFO    ] [STEP 165]       B0_excluded_reference = -0.0032
+[2026-12-15 14:35:39 UTC] [INFO    ] [STEP 165]       R_H_m = 1.3207048e+26
+[2026-12-15 14:35:39 UTC] [INFO    ] [STEP 165]       H0 = 2.27e-18
+[2026-12-15 14:35:39 UTC] [INFO    ] [STEP 165]       r_b_AU = 250
+[2026-12-15 14:35:39 UTC] [INFO    ] [STEP 165]       cap_deg = 60
+[2026-12-15 14:35:39 UTC] [INFO    ] [STEP 165]     inputs [n=5]
+[2026-12-15 14:35:39 UTC] [INFO    ] [STEP 165]     crossing_geometry:
+[2026-12-15 14:35:39 UTC] [INFO    ] [STEP 165]       approximation = Published original/future two-body conics at 250 AU; not full metric trajectories
+[2026-12-15 14:35:39 UTC] [INFO    ] [STEP 165]       median_separation_deg = 28.00501
+[2026-12-15 14:35:39 UTC] [INFO    ] [STEP 165]       min_separation_deg = 5.8884762
+[2026-12-15 14:35:39 UTC] [INFO    ] [STEP 165]       max_separation_deg = 54.938365
+[2026-12-15 14:35:39 UTC] [INFO    ] [STEP 165]       profile_selection = Exploratory signed-dipole excursion; not an independently calibrated profile
+[2026-12-15 14:35:39 UTC] [INFO    ] [STEP 165]       note = Spatial entry and exit are not generally antipodal. Uniform-grid harmonics use the coin...
+[2026-12-15 14:35:39 UTC] [INFO    ] [STEP 165]     crossing_geometry.field_axis_ecliptic_deg [n=2]: median=10.5 min=-13 max=34
+[2026-12-15 14:35:39 UTC] [INFO    ] [STEP 165]     velocity_provenance:
+[2026-12-15 14:35:39 UTC] [INFO    ] [STEP 165]       source = step_b30 aa_back and h; two-body radial vis-viva
+[2026-12-15 14:35:39 UTC] [INFO    ] [STEP 165]       radius_AU = 250
+[2026-12-15 14:35:39 UTC] [INFO    ] [STEP 165]       n_comets = 229
+[2026-12-15 14:35:39 UTC] [INFO    ] [STEP 165]       n_imputed = 0
+[2026-12-15 14:35:39 UTC] [INFO    ] [STEP 165]       median_AU_yr = 0.55608494
+[2026-12-15 14:35:39 UTC] [INFO    ] [STEP 165]       note = Replaces failed exact-name join to a 100-AU total-speed table; no fallback speeds.
+[2026-12-15 14:35:39 UTC] [INFO    ] [STEP 165]     anchors:
+[2026-12-15 14:35:39 UTC] [INFO    ] [STEP 165]       Newtonian_tracking_250AU = 3.9479966e-11
+[2026-12-15 14:35:39 UTC] [INFO    ] [STEP 165]       Galactic_ambient = 7e-07
+[2026-12-15 14:35:39 UTC] [INFO    ] [STEP 165]       solar_surface = 2.1e-06
+[2026-12-15 14:35:39 UTC] [INFO    ] [STEP 165]       required_u_b_signed_dip_ell8 = 0.0002512425
+[2026-12-15 14:35:39 UTC] [INFO    ] [STEP 165]       cosmological_ambient = 0.75
+[2026-12-15 14:35:39 UTC] [INFO    ] [STEP 165]     headline:
+[2026-12-15 14:35:39 UTC] [INFO    ] [STEP 165]       morph = signed_dip: excursion cos(theta); published conic spatial crossings
+[2026-12-15 14:35:39 UTC] [INFO    ] [STEP 165]       ell_au = 8
+[2026-12-15 14:35:39 UTC] [INFO    ] [STEP 165]       u_b_required = 0.0002512425
+[2026-12-15 14:35:39 UTC] [INFO    ] [STEP 165]       rho_pred_vs_resid = 0.15690646
+[2026-12-15 14:35:39 UTC] [INFO    ] [STEP 165]       p_pred_vs_resid = 0.016991504
+[2026-12-15 14:35:39 UTC] [INFO    ] [STEP 165]       rho_in_cap = 0.031266003
+[2026-12-15 14:35:39 UTC] [INFO    ] [STEP 165]       p_in_cap = 0.79001683
+[2026-12-15 14:35:39 UTC] [INFO    ] [STEP 165]       pred_pole_med = 6.1978218
+[2026-12-15 14:35:39 UTC] [INFO    ] [STEP 165]       pred_mid_med = 0.25349645
+[2026-12-15 14:35:39 UTC] [INFO    ] [STEP 165]       pred_mean_absorbed = 3.379295
+[2026-12-15 14:35:39 UTC] [INFO    ] [STEP 165]       signed_transport_pole_med = -6.1978218
+[2026-12-15 14:35:39 UTC] [INFO    ] [STEP 165]       signed_transport_mid_med = -0.25349645
+[2026-12-15 14:35:39 UTC] [INFO    ] [STEP 165]       signed_transport_contrast = -5.9443253
+[2026-12-15 14:35:39 UTC] [INFO    ] [STEP 165]       roll_pole_med = 6.5581239e-05
+[2026-12-15 14:35:39 UTC] [INFO    ] [STEP 165]       roll_mid_med = 1.3961458e-05
+[2026-12-15 14:35:39 UTC] [INFO    ] [STEP 165]       roll_cos1_uniform = 0
+[2026-12-15 14:35:39 UTC] [INFO    ] [STEP 165]       measured_contrast_yr = 5.9443253
+[2026-12-15 14:35:39 UTC] [INFO    ] [STEP 165]     headline.harmonics_uniform:
+[2026-12-15 14:35:39 UTC] [INFO    ] [STEP 165]       cos1 = -1.7241165e-44
+[2026-12-15 14:35:39 UTC] [INFO    ] [STEP 165]       cos2 = 1.6656919e-28
+[2026-12-15 14:35:39 UTC] [INFO    ] [STEP 165]     tracking_baseline:
+[2026-12-15 14:35:39 UTC] [INFO    ] [STEP 165]       u_b = 3.9479966e-11
+[2026-12-15 14:35:39 UTC] [INFO    ] [STEP 165]       pred_contrast_s = 1.1438636e-19
+[2026-12-15 14:35:39 UTC] [INFO    ] [STEP 165]       statement = potential-tracking amplitude under-produces the measured slip by ~24 orders -- a genuin...
+[2026-12-15 14:35:39 UTC] [INFO    ] [STEP 165]     scan.signed_dip|ell4:
+[2026-12-15 14:35:39 UTC] [INFO    ] [STEP 165]       tag = signed_dip|ell4
+[2026-12-15 14:35:39 UTC] [INFO    ] [STEP 165]       ... (snapshot truncated; full values in JSON)
+[2026-12-15 14:35:39 UTC] [INFO    ] [STEP 165] ================================================================================
+[2026-12-15 14:35:39 UTC] [INFO    ] [STEP 165] STEP 165 COMPLETE: SUCCESS
+[2026-12-15 14:35:39 UTC] [INFO    ] [STEP 165] Provenance data saved to /Users/matthewsmawfield/www/Temporal Equivalence Principle/TEP-9/results/provenance/step_165_disformal_slip_provenance.json
+[2026-12-15 14:35:39 UTC] [INFO    ] [STEP 165] 
+[2026-12-15 14:35:39 UTC] [INFO    ] [STEP 165] ================================================================================
+[2026-12-15 14:35:39 UTC] [INFO    ] [STEP 165] EXECUTIVE SUMMARY
+[2026-12-15 14:35:39 UTC] [INFO    ] [STEP 165] ================================================================================
+[2026-12-15 14:35:39 UTC] [INFO    ] [STEP 165] Step: step_165_disformal_slip (Step 165)
+[2026-12-15 14:35:39 UTC] [INFO    ] [STEP 165] Status: SUCCESS
+[2026-12-15 14:35:39 UTC] [INFO    ] [STEP 165] Duration: 13.27m
+[2026-12-15 14:35:39 UTC] [INFO    ] [STEP 165] Log Records: 153
+[2026-12-15 14:35:39 UTC] [INFO    ] [STEP 165] Output Files: 3
+[2026-12-15 14:35:39 UTC] [INFO    ] [STEP 165] Key Outputs:
+[2026-12-15 14:35:39 UTC] [INFO    ] [STEP 165]   - step_b131_disformal_slip.json (19.76 KB)
+[2026-12-15 14:35:39 UTC] [INFO    ] [STEP 165]   - step_b131_disformal_slip.csv (2.70 KB)
+[2026-12-15 14:35:39 UTC] [INFO    ] [STEP 165]   - step_b131_disformal_slip.png (160.60 KB)
+[2026-12-15 14:35:39 UTC] [INFO    ] [STEP 165] ================================================================================

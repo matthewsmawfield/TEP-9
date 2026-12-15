@@ -1,12 +1,12 @@
 {
-  "timestamp_utc": "2026-10-17T19:30:29.927700+00:00",
+  "timestamp_utc": "2026-12-11T17:19:40.880920+00:00",
   "scope": "Repository syntax/inventory and exact publication bindings. Not a complete numerical rerun or a proof of TEP.",
   "summary": {
     "registered_steps": 152,
-    "python_sources": 189,
-    "bound_claim_occurrences": 693,
+    "python_sources": 190,
+    "bound_claim_occurrences": 700,
     "unique_bound_claims": 405,
-    "result_files": 146,
+    "result_files": 147,
     "hard_errors": 0,
     "legacy_files_with_nonfinite_values": 0,
     "results_with_newer_inputs": 0,
@@ -126,6 +126,87 @@
       "source_sha256": "ea1c026a3775f886ef008bc66cae360f05ff53c4413c53fa97b8a09ca2f5d781"
     },
     {
+      "claim": "fp_model_n",
+      "component": "1_abstract.html",
+      "result": "step_b129_footprint_forward.json",
+      "path": [
+        "results",
+        "class1_all",
+        "n"
+      ],
+      "value": 52,
+      "source_sha256": "3495b1fce4dcce6494a9e38445efe0016b33f718274640c54abae1cba1f4fa36"
+    },
+    {
+      "claim": "fp_pdir",
+      "component": "1_abstract.html",
+      "result": "step_b129_footprint_forward.json",
+      "path": [
+        "results",
+        "class1_all",
+        "T2",
+        "p_dir_tno"
+      ],
+      "value": 0.009248843894513185,
+      "source_sha256": "3495b1fce4dcce6494a9e38445efe0016b33f718274640c54abae1cba1f4fa36"
+    },
+    {
+      "claim": "post2017_dipole",
+      "component": "1_abstract.html",
+      "result": "step_b88_lineage_aphelion.json",
+      "path": [
+        "results",
+        "post2017_near_parabolic",
+        "T1_tide_aware",
+        "cap_34_-13",
+        "d_par"
+      ],
+      "value": 0.0949,
+      "source_sha256": "c32d4d91740b8b76779bac3f8930d3d88d30c8b46d3917b28172eb43e7425c65"
+    },
+    {
+      "claim": "post2017_p",
+      "component": "1_abstract.html",
+      "result": "step_b88_lineage_aphelion.json",
+      "path": [
+        "results",
+        "post2017_near_parabolic",
+        "T1_tide_aware",
+        "cap_34_-13",
+        "p_tide_null"
+      ],
+      "value": 0.0021498925053747312,
+      "source_sha256": "c32d4d91740b8b76779bac3f8930d3d88d30c8b46d3917b28172eb43e7425c65"
+    },
+    {
+      "claim": "census_dpar_2",
+      "component": "1_abstract.html",
+      "result": "step_b72_cometels_dipole.json",
+      "path": [
+        "samples",
+        "broad_census",
+        "T2_dipole_tide_null",
+        "tno_extreme_34_-13",
+        "d_par"
+      ],
+      "value": 0.1007,
+      "source_sha256": "080d7bf9b52a4fe667b4e83b59eba9943bb758a91656556a9230c216ce39cb1c"
+    },
+    {
+      "claim": "census_p_sci",
+      "component": "1_abstract.html",
+      "result": "step_b72_cometels_dipole.json",
+      "path": [
+        "samples",
+        "broad_census",
+        "T2_dipole_tide_null",
+        "tno_extreme_34_-13",
+        "p_tide_null"
+      ],
+      "value": 0.0015499225038748063,
+      "source_sha256": "080d7bf9b52a4fe667b4e83b59eba9943bb758a91656556a9230c216ce39cb1c"
+    },
+    {
       "claim": "code_p",
       "component": "1_abstract.html",
       "result": "step_11_code_confirm.json",
@@ -201,31 +282,6 @@
       "source_sha256": "1c522e480fc629dde96e503f53b395c41779cc951acb111fb4e6e6b80a1780e2"
     },
     {
-      "claim": "fp_model_n",
-      "component": "1_abstract.html",
-      "result": "step_b129_footprint_forward.json",
-      "path": [
-        "results",
-        "class1_all",
-        "n"
-      ],
-      "value": 52,
-      "source_sha256": "3495b1fce4dcce6494a9e38445efe0016b33f718274640c54abae1cba1f4fa36"
-    },
-    {
-      "claim": "fp_pdir",
-      "component": "1_abstract.html",
-      "result": "step_b129_footprint_forward.json",
-      "path": [
-        "results",
-        "class1_all",
-        "T2",
-        "p_dir_tno"
-      ],
-      "value": 0.009248843894513185,
-      "source_sha256": "3495b1fce4dcce6494a9e38445efe0016b33f718274640c54abae1cba1f4fa36"
-    },
-    {
       "claim": "global_score",
       "component": "1_abstract.html",
       "result": "step_b90_global_synthesis.json",
@@ -275,10 +331,11 @@
       "result": "step_b32_detection_power.json",
       "path": [
         "N_exact_C1_binomial",
-        "C1_95pct_at_1pct"
+        "C1_95pct_at_1pct",
+        "n"
       ],
-      "value": 123,
-      "source_sha256": "e34a6f7f26f0a93280bb682be5bf7b667769eb553ca4caf2f2aa39075e45e8f7"
+      "value": 140,
+      "source_sha256": "b7f4219c88ae224ded1084f6f6bf76f97615ec8ba7a7f40946e0cbd3c1a5620d"
     },
     {
       "claim": "resident_r",
@@ -327,6 +384,34 @@
       ],
       "value": 0.0073496325183740815,
       "source_sha256": "ea1c026a3775f886ef008bc66cae360f05ff53c4413c53fa97b8a09ca2f5d781"
+    },
+    {
+      "claim": "post2017_dipole",
+      "component": "5_transit.html",
+      "result": "step_b88_lineage_aphelion.json",
+      "path": [
+        "results",
+        "post2017_near_parabolic",
+        "T1_tide_aware",
+        "cap_34_-13",
+        "d_par"
+      ],
+      "value": 0.0949,
+      "source_sha256": "c32d4d91740b8b76779bac3f8930d3d88d30c8b46d3917b28172eb43e7425c65"
+    },
+    {
+      "claim": "post2017_p",
+      "component": "5_transit.html",
+      "result": "step_b88_lineage_aphelion.json",
+      "path": [
+        "results",
+        "post2017_near_parabolic",
+        "T1_tide_aware",
+        "cap_34_-13",
+        "p_tide_null"
+      ],
+      "value": 0.0021498925053747312,
+      "source_sha256": "c32d4d91740b8b76779bac3f8930d3d88d30c8b46d3917b28172eb43e7425c65"
     },
     {
       "claim": "code_in",
@@ -4483,7 +4568,7 @@
         "median_separation_deg"
       ],
       "value": 28.00501033174346,
-      "source_sha256": "cd2f3a1de6c015f7aaec38d064668e0bb7731e90c80bd3fb2101698df803099a"
+      "source_sha256": "3c27b88925290faeb1be144541b1ed6e79647a2cf25e351c0fda1f1c2ab99d04"
     },
     {
       "claim": "df_adm_amplitude_contrast",
@@ -4494,7 +4579,7 @@
         "observable_amplitude_contrast_yr"
       ],
       "value": 5.944325318617992,
-      "source_sha256": "cd2f3a1de6c015f7aaec38d064668e0bb7731e90c80bd3fb2101698df803099a"
+      "source_sha256": "3c27b88925290faeb1be144541b1ed6e79647a2cf25e351c0fda1f1c2ab99d04"
     },
     {
       "claim": "df_ub_req",
@@ -4505,7 +4590,7 @@
         "u_b_required"
       ],
       "value": 0.00025124250221149623,
-      "source_sha256": "cd2f3a1de6c015f7aaec38d064668e0bb7731e90c80bd3fb2101698df803099a"
+      "source_sha256": "3c27b88925290faeb1be144541b1ed6e79647a2cf25e351c0fda1f1c2ab99d04"
     },
     {
       "claim": "df_adm_signed_transport",
@@ -4516,7 +4601,7 @@
         "admissible_signed_transport_contrast_yr"
       ],
       "value": -5.944325318617992,
-      "source_sha256": "cd2f3a1de6c015f7aaec38d064668e0bb7731e90c80bd3fb2101698df803099a"
+      "source_sha256": "3c27b88925290faeb1be144541b1ed6e79647a2cf25e351c0fda1f1c2ab99d04"
     },
     {
       "claim": "df_excluded_signed_transport",
@@ -4527,7 +4612,7 @@
         "excluded_signed_transport_contrast_yr"
       ],
       "value": 5.944325318617992,
-      "source_sha256": "cd2f3a1de6c015f7aaec38d064668e0bb7731e90c80bd3fb2101698df803099a"
+      "source_sha256": "3c27b88925290faeb1be144541b1ed6e79647a2cf25e351c0fda1f1c2ab99d04"
     },
     {
       "claim": "df_rho_pred",
@@ -4538,7 +4623,7 @@
         "rho_pred_vs_resid"
       ],
       "value": 0.15690645828545166,
-      "source_sha256": "cd2f3a1de6c015f7aaec38d064668e0bb7731e90c80bd3fb2101698df803099a"
+      "source_sha256": "3c27b88925290faeb1be144541b1ed6e79647a2cf25e351c0fda1f1c2ab99d04"
     },
     {
       "claim": "df_rho_pred_p",
@@ -4549,7 +4634,7 @@
         "p_pred_vs_resid"
       ],
       "value": 0.01699150424787606,
-      "source_sha256": "cd2f3a1de6c015f7aaec38d064668e0bb7731e90c80bd3fb2101698df803099a"
+      "source_sha256": "3c27b88925290faeb1be144541b1ed6e79647a2cf25e351c0fda1f1c2ab99d04"
     },
     {
       "claim": "met_w_pcap",
@@ -7751,7 +7836,7 @@
         "admissible_signed_transport_contrast_yr"
       ],
       "value": -5.944325318617992,
-      "source_sha256": "cd2f3a1de6c015f7aaec38d064668e0bb7731e90c80bd3fb2101698df803099a"
+      "source_sha256": "3c27b88925290faeb1be144541b1ed6e79647a2cf25e351c0fda1f1c2ab99d04"
     },
     {
       "claim": "df_excluded_signed_transport",
@@ -7762,7 +7847,7 @@
         "excluded_signed_transport_contrast_yr"
       ],
       "value": 5.944325318617992,
-      "source_sha256": "cd2f3a1de6c015f7aaec38d064668e0bb7731e90c80bd3fb2101698df803099a"
+      "source_sha256": "3c27b88925290faeb1be144541b1ed6e79647a2cf25e351c0fda1f1c2ab99d04"
     },
     {
       "claim": "df_adm_amplitude_contrast",
@@ -7773,7 +7858,7 @@
         "observable_amplitude_contrast_yr"
       ],
       "value": 5.944325318617992,
-      "source_sha256": "cd2f3a1de6c015f7aaec38d064668e0bb7731e90c80bd3fb2101698df803099a"
+      "source_sha256": "3c27b88925290faeb1be144541b1ed6e79647a2cf25e351c0fda1f1c2ab99d04"
     },
     {
       "claim": "df_cross_sep_med",
@@ -7784,7 +7869,7 @@
         "median_separation_deg"
       ],
       "value": 28.00501033174346,
-      "source_sha256": "cd2f3a1de6c015f7aaec38d064668e0bb7731e90c80bd3fb2101698df803099a"
+      "source_sha256": "3c27b88925290faeb1be144541b1ed6e79647a2cf25e351c0fda1f1c2ab99d04"
     },
     {
       "claim": "df_contrast",
@@ -7795,7 +7880,7 @@
         "measured_contrast_yr"
       ],
       "value": 5.944325318617941,
-      "source_sha256": "cd2f3a1de6c015f7aaec38d064668e0bb7731e90c80bd3fb2101698df803099a"
+      "source_sha256": "3c27b88925290faeb1be144541b1ed6e79647a2cf25e351c0fda1f1c2ab99d04"
     },
     {
       "claim": "df_ub_req",
@@ -7806,7 +7891,7 @@
         "u_b_required"
       ],
       "value": 0.00025124250221149623,
-      "source_sha256": "cd2f3a1de6c015f7aaec38d064668e0bb7731e90c80bd3fb2101698df803099a"
+      "source_sha256": "3c27b88925290faeb1be144541b1ed6e79647a2cf25e351c0fda1f1c2ab99d04"
     },
     {
       "claim": "df_rho_pred",
@@ -7817,7 +7902,7 @@
         "rho_pred_vs_resid"
       ],
       "value": 0.15690645828545166,
-      "source_sha256": "cd2f3a1de6c015f7aaec38d064668e0bb7731e90c80bd3fb2101698df803099a"
+      "source_sha256": "3c27b88925290faeb1be144541b1ed6e79647a2cf25e351c0fda1f1c2ab99d04"
     },
     {
       "claim": "df_rho_pred_p",
@@ -7828,7 +7913,7 @@
         "p_pred_vs_resid"
       ],
       "value": 0.01699150424787606,
-      "source_sha256": "cd2f3a1de6c015f7aaec38d064668e0bb7731e90c80bd3fb2101698df803099a"
+      "source_sha256": "3c27b88925290faeb1be144541b1ed6e79647a2cf25e351c0fda1f1c2ab99d04"
     },
     {
       "claim": "df_track_contrast_s",
@@ -7839,7 +7924,7 @@
         "pred_contrast_s"
       ],
       "value": 1.1438635776324136e-19,
-      "source_sha256": "cd2f3a1de6c015f7aaec38d064668e0bb7731e90c80bd3fb2101698df803099a"
+      "source_sha256": "3c27b88925290faeb1be144541b1ed6e79647a2cf25e351c0fda1f1c2ab99d04"
     },
     {
       "claim": "df_gal_ratio",
@@ -7851,7 +7936,7 @@
         "ratio_vs_galactic"
       ],
       "value": 358.9178603021375,
-      "source_sha256": "cd2f3a1de6c015f7aaec38d064668e0bb7731e90c80bd3fb2101698df803099a"
+      "source_sha256": "3c27b88925290faeb1be144541b1ed6e79647a2cf25e351c0fda1f1c2ab99d04"
     },
     {
       "claim": "df_dlna_ppm",
@@ -7863,7 +7948,7 @@
         "delta_lnA_ppm"
       ],
       "value": 251.24250221149623,
-      "source_sha256": "cd2f3a1de6c015f7aaec38d064668e0bb7731e90c80bd3fb2101698df803099a"
+      "source_sha256": "3c27b88925290faeb1be144541b1ed6e79647a2cf25e351c0fda1f1c2ab99d04"
     },
     {
       "claim": "df_conf_ratio",
@@ -7875,7 +7960,7 @@
         "ratio_vs_sustained_bound"
       ],
       "value": 62.81062555287406,
-      "source_sha256": "cd2f3a1de6c015f7aaec38d064668e0bb7731e90c80bd3fb2101698df803099a"
+      "source_sha256": "3c27b88925290faeb1be144541b1ed6e79647a2cf25e351c0fda1f1c2ab99d04"
     },
     {
       "claim": "df_adm_slip_inst",
@@ -7887,7 +7972,7 @@
         "max_slip_contrast_instantaneous_yr"
       ],
       "value": 0.00023869873655394655,
-      "source_sha256": "cd2f3a1de6c015f7aaec38d064668e0bb7731e90c80bd3fb2101698df803099a"
+      "source_sha256": "3c27b88925290faeb1be144541b1ed6e79647a2cf25e351c0fda1f1c2ab99d04"
     },
     {
       "claim": "df_deficit_inst",
@@ -7899,7 +7984,7 @@
         "deficit_vs_measured_instantaneous"
       ],
       "value": 24903.044751870766,
-      "source_sha256": "cd2f3a1de6c015f7aaec38d064668e0bb7731e90c80bd3fb2101698df803099a"
+      "source_sha256": "3c27b88925290faeb1be144541b1ed6e79647a2cf25e351c0fda1f1c2ab99d04"
     },
     {
       "claim": "df_shear_imp",
@@ -7911,7 +7996,7 @@
         "delta_v_m_s"
       ],
       "value": 8566839624.4997635,
-      "source_sha256": "cd2f3a1de6c015f7aaec38d064668e0bb7731e90c80bd3fb2101698df803099a"
+      "source_sha256": "3c27b88925290faeb1be144541b1ed6e79647a2cf25e351c0fda1f1c2ab99d04"
     },
     {
       "claim": "df_shear_ratio",
@@ -7923,7 +8008,18 @@
         "ratio"
       ],
       "value": 244166453.43608794,
-      "source_sha256": "cd2f3a1de6c015f7aaec38d064668e0bb7731e90c80bd3fb2101698df803099a"
+      "source_sha256": "3c27b88925290faeb1be144541b1ed6e79647a2cf25e351c0fda1f1c2ab99d04"
+    },
+    {
+      "claim": "df_ub_req",
+      "component": "7_discussion.html",
+      "result": "step_b131_disformal_slip.json",
+      "path": [
+        "headline",
+        "u_b_required"
+      ],
+      "value": 0.00025124250221149623,
+      "source_sha256": "3c27b88925290faeb1be144541b1ed6e79647a2cf25e351c0fda1f1c2ab99d04"
     },
     {
       "claim": "df_ub_energy",
@@ -7937,7 +8033,7 @@
         "u_b"
       ],
       "value": 1.0289804298495105e-12,
-      "source_sha256": "cd2f3a1de6c015f7aaec38d064668e0bb7731e90c80bd3fb2101698df803099a"
+      "source_sha256": "3c27b88925290faeb1be144541b1ed6e79647a2cf25e351c0fda1f1c2ab99d04"
     },
     {
       "claim": "df_b0_req_energy",
@@ -7951,7 +8047,7 @@
         "B0_required_for_measured"
       ],
       "value": 1.1373495233009613e+31,
-      "source_sha256": "cd2f3a1de6c015f7aaec38d064668e0bb7731e90c80bd3fb2101698df803099a"
+      "source_sha256": "3c27b88925290faeb1be144541b1ed6e79647a2cf25e351c0fda1f1c2ab99d04"
     },
     {
       "claim": "dissoc_sdrot",
@@ -10161,7 +10257,7 @@
     },
     {
       "file": "core/constants.py",
-      "sha256": "1e576235def05b6f479af88b5cc2b065e4eac532923f2f372a2fdba65ac9ae3d"
+      "sha256": "3e9287a4d9174d0c5d11d068fce5236cc27474a9a817e75fd1783e217e660cc1"
     },
     {
       "file": "core/cosmology.py",
@@ -10169,11 +10265,11 @@
     },
     {
       "file": "core/evidence.py",
-      "sha256": "2acdb1d3a3a0782a2fa3f5700fef20413515a092f914b253a65c8d62a9b592cd"
+      "sha256": "b3e373a5c4eb28d45f756ec57b6c54733267de2e6ab1e9116830e79af328a18c"
     },
     {
       "file": "core/optical_geometry.py",
-      "sha256": "46c04e92e46198cda2a5b78b310986bd1afaf8f7c6274b25cefba037aaff16f0"
+      "sha256": "c2f081785daa49085dfb479c156be55ca4bbac93027f8d81167ab0133277a191"
     },
     {
       "file": "core/radio_plasma.py",
@@ -10181,7 +10277,7 @@
     },
     {
       "file": "core/scalar_field.py",
-      "sha256": "826b308dd91617af5b8e361519e0f72968ada87bb6f9a7dbf00b63537d752462"
+      "sha256": "4d25d104ce4fe52064cfc5183d0e056dee5897f2a913776bf1272ad72ab303ef"
     },
     {
       "file": "core/screening.py",
@@ -10233,7 +10329,7 @@
     },
     {
       "file": "scripts/generate_site_pdf.py",
-      "sha256": "dd00717f299f6008b262c1e075ff3cb06b9554ef9871aabd8da399c47b4d0be0"
+      "sha256": "198bc9d5bd0443d61c868fb9d0af2a6048eb961f6244a683a205e643993e9eed"
     },
     {
       "file": "scripts/recover_leg_channels.py",
@@ -10461,7 +10557,7 @@
     },
     {
       "file": "scripts/steps/step_067_detection_power.py",
-      "sha256": "d0958cd0969264c547d3a8a88b86fca7c10b087bb00384ff84f778a14369b1a6"
+      "sha256": "3fce63119a784372e364d3f7a56dc103415b9574907fcd1fc7464f4672606d95"
     },
     {
       "file": "scripts/steps/step_068_wall_vs_field.py",
@@ -10538,6 +10634,10 @@
     {
       "file": "scripts/steps/step_086_slip_physics.py",
       "sha256": "bef33b6dea7bc86d5f37582ecd6e0314a3b05a9c6b0ce46e901d3735cbef3190"
+    },
+    {
+      "file": "scripts/steps/step_086b_controlled_mechanism_test.py",
+      "sha256": "f29228909b891869a4d9c22cfa75e5ee0affd7cc7f2cd8ec50733b6b28c78560"
     },
     {
       "file": "scripts/steps/step_087_distance_ladder.py",
@@ -10645,7 +10745,7 @@
     },
     {
       "file": "scripts/steps/step_113_resident_ledger.py",
-      "sha256": "4901ab9504d388fcb07fb73e21a332a94199be98a5a3f82c872eff25cf58bc9e"
+      "sha256": "87f8cb8cea86c52d28116c0a5d39f35ab3c4bc20d4b7c715810d6ade984fc415"
     },
     {
       "file": "scripts/steps/step_114_claims_trace.py",
@@ -10853,7 +10953,7 @@
     },
     {
       "file": "scripts/steps/step_165_disformal_slip.py",
-      "sha256": "d0ba5327d2767480209b699fefc9aa02779408dad21a505f10e42495dbe21892"
+      "sha256": "b9db764df1bf9c844578985032b3e03e89fe8136925c02c0a5697f59a04541c0"
     },
     {
       "file": "scripts/utils/boundary_transport.py",
@@ -11448,7 +11548,7 @@
     },
     {
       "file": "step_b131_disformal_slip.json",
-      "sha256": "cd2f3a1de6c015f7aaec38d064668e0bb7731e90c80bd3fb2101698df803099a",
+      "sha256": "3c27b88925290faeb1be144541b1ed6e79647a2cf25e351c0fda1f1c2ab99d04",
       "nonfinite_count": 0,
       "nonfinite_paths": [],
       "declared_producer": "step_165_disformal_slip",
@@ -11716,7 +11816,7 @@
     },
     {
       "file": "step_b32_detection_power.json",
-      "sha256": "e34a6f7f26f0a93280bb682be5bf7b667769eb553ca4caf2f2aa39075e45e8f7",
+      "sha256": "b7f4219c88ae224ded1084f6f6bf76f97615ec8ba7a7f40946e0cbd3c1a5620d",
       "nonfinite_count": 0,
       "nonfinite_paths": [],
       "declared_producer": null,
@@ -11950,6 +12050,20 @@
       "nonfinite_paths": [],
       "declared_producer": null,
       "inputs": [],
+      "older_than_declared_producer": null
+    },
+    {
+      "file": "step_b51b_mechanism_forward_test.json",
+      "sha256": "17f9fe958899b55962f9d46952861915b1918245d789549cfddbdb03659f8454",
+      "nonfinite_count": 0,
+      "nonfinite_paths": [],
+      "declared_producer": "086b",
+      "inputs": [
+        {
+          "input": "results/step_b30_proper_time_slip.csv (same as step 086)",
+          "annotated": true
+        }
+      ],
       "older_than_declared_producer": null
     },
     {
@@ -12488,7 +12602,7 @@
     },
     {
       "file": "step_b77_resident_ledger.json",
-      "sha256": "3c9bd3b94184f4be1f33e1edbc54c342df07e47267b588ed660994856ac220c2",
+      "sha256": "f9210d698b4ee66f166b26741fea3de8396f7b17b4f73df67c6b896a20a78611",
       "nonfinite_count": 0,
       "nonfinite_paths": [],
       "declared_producer": "step_113_resident_ledger",

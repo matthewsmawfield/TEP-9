@@ -1,0 +1,157 @@
+[2026-12-13 19:40:14 UTC] [INFO    ] [STEP 086B] LOGGER INITIALIZED: step_086b_controlled_mechanism_test (Step 086B)
+[2026-12-13 19:40:14 UTC] [DEBUG   ] [STEP 086B] Log file: /Users/matthewsmawfield/www/Temporal Equivalence Principle/TEP-9/logs/step_086b_controlled_mechanism_test.log
+[2026-12-13 19:40:14 UTC] [DEBUG   ] [STEP 086B] Project root: /Users/matthewsmawfield/www/Temporal Equivalence Principle/TEP-9
+[2026-12-13 19:40:14 UTC] [DEBUG   ] [STEP 086B] Start time (UTC): 2026-12-13T19:40:14.690653+00:00
+[2026-12-13 19:40:14 UTC] [INFO    ] [STEP 086B] 
+[2026-12-13 19:40:14 UTC] [INFO    ] [STEP 086B] STEP PURPOSE
+[2026-12-13 19:40:14 UTC] [INFO    ] [STEP 086B] --------------------------------------------------------------------------------
+[2026-12-13 19:40:14 UTC] [INFO    ] [STEP 086B]   Step 086b -- noise-aware slip-mechanism test (supersedes the step-086
+[2026-12-13 19:40:14 UTC] [INFO    ] [STEP 086B]   positive-only discriminator; issues.md #106).
+[2026-12-13 19:40:14 UTC] [INFO    ] [STEP 086B]   Step 086 fitted log-log slopes to POSITIVE-ONLY residuals.  Injection
+[2026-12-13 19:40:14 UTC] [INFO    ] [STEP 086B]   testing (this step, block 1) shows that estimator returns the same
+[2026-12-13 19:40:14 UTC] [INFO    ] [STEP 086B]   s_tau ~ -0.2 for every mechanism and for pure noise: it carries no
+[2026-12-13 19:40:14 UTC] [INFO    ] [STEP 086B]   discriminative information, and both its "flat => boundary" reading and
+[2026-12-13 19:40:14 UTC] [INFO    ] [STEP 086B]   its "arc-epoch strongly excluded" reading were estimator artefacts.
+[2026-12-13 19:40:14 UTC] [INFO    ] [STEP 086B]   This step replaces it with three calibrated, sign-retaining tests that
+[2026-12-13 19:40:14 UTC] [INFO    ] [STEP 086B]   use the out-of-cap cohort as the matched noise control:
+[2026-12-13 19:40:14 UTC] [INFO    ] [STEP 086B]   block 1  legacy-estimator invalidation by injection-recovery
+[2026-12-13 19:40:14 UTC] [INFO    ] [STEP 086B]   (angular / boundary / arc-epoch / null injected at matched
+[2026-12-13 19:40:14 UTC] [INFO    ] [STEP 086B]   amplitude into the empirical out-of-cap noise; legacy and
+[2026-12-13 19:40:14 UTC] [INFO    ] [STEP 086B]   signed estimators run on every realization).
+[2026-12-13 19:40:14 UTC] [INFO    ] [STEP 086B]   block 2  control-subtracted q-bin pattern test (PRIMARY):
+[2026-12-13 19:40:14 UTC] [INFO    ] [STEP 086B]   per-bin median(in-cap) - median(out-of-cap) with bootstrap
+[2026-12-13 19:40:14 UTC] [INFO    ] [STEP 086B]   covariance; chi2 template fits for the three mechanisms
+[2026-12-13 19:40:14 UTC] [INFO    ] [STEP 086B]   (boundary: pattern ~ q^+0.5; arc-epoch: ~ q^-1.5; angular:
+[2026-12-13 19:40:14 UTC] [INFO    ] [STEP 086B]   constant) with amplitude and offset profiled.
+[2026-12-13 19:40:14 UTC] [INFO    ] [STEP 086B]   block 3  signed profile-WLS exponent fit with injection-calibrated
+[2026-12-13 19:40:14 UTC] [INFO    ] [STEP 086B]   p-values of the observed statistic under each mechanism
+[2026-12-13 19:40:14 UTC] [INFO    ] [STEP 086B]   (adjudication items 1-2 of issues.md #106).
+[2026-12-13 19:40:14 UTC] [INFO    ] [STEP 086B]   block 4  sensitivity forecast: noise reduction / sample multiplier
+[2026-12-13 19:40:14 UTC] [INFO    ] [STEP 086B]   needed for 2-sigma separation of boundary from angular and
+[2026-12-13 19:40:14 UTC] [INFO    ] [STEP 086B]   from arc-epoch.
+[2026-12-13 19:40:14 UTC] [INFO    ] [STEP 086B]   Data: results/step_b30_proper_time_slip.csv (same input as step 086).
+[2026-12-13 19:40:14 UTC] [INFO    ] [STEP 086B]   Outputs
+[2026-12-13 19:40:14 UTC] [INFO    ] [STEP 086B]   results/step_b51b_mechanism_forward_test.json
+[2026-12-13 19:40:14 UTC] [INFO    ] [STEP 086B]   results/figures/supplementary/step_b51b_mechanism_pattern.png
+[2026-12-13 19:40:14 UTC] [INFO    ] [STEP 086B] --------------------------------------------------------------------------------
+[2026-12-13 19:40:14 UTC] [INFO    ] [STEP 086B] EXECUTION ENVIRONMENT: python 3.13.5 | macOS-26.5.1 | numpy 2.1.3 | scipy 1.18.1 | pandas 2.2.3 | astropy 8.0.3 | rebound 5.1.1 | matplotlib 3.9.2 | cpus 15
+[2026-12-13 19:40:14 UTC] [INFO    ] [STEP 086B] SCRIPT: scripts/steps/step_086b_controlled_mechanism_test.py
+[2026-12-13 19:40:14 UTC] [INFO    ] [STEP 086B] SCRIPT SHA256: f29228909b891869a4d9c22cfa75e5ee0affd7cc7f2cd8ec50733b6b28c78560
+[2026-12-13 19:40:14 UTC] [INFO    ] [STEP 086B] SCRIPT SIZE: 20152 bytes
+[2026-12-13 19:40:14 UTC] [INFO    ] [STEP 086B] ================================================================================
+[2026-12-13 19:40:14 UTC] [INFO    ] [STEP 086B] Noise-aware slip-mechanism test (issues.md #106)
+[2026-12-13 19:40:14 UTC] [INFO    ] [STEP 086B] ================================================================================
+[2026-12-13 19:40:15 UTC] [INFO    ] [STEP 086B] in-cap n=75, out-of-cap n=154, q0=3.69
+[2026-12-13 19:40:15 UTC] [INFO    ] [STEP 086B] noise sigma(dres) per bin: [0.006298374309519644, 0.0013836836666327316, 0.0003752682325099158]
+[2026-12-13 19:40:15 UTC] [INFO    ] [STEP 086B] noise sigma(dtau) per bin: [11.758640073931778, 6.613598978172637, 13.971639322819145]
+[2026-12-13 19:40:15 UTC] [INFO    ] [STEP 086B] block 1: injection-recovery of legacy and signed estimators
+[2026-12-13 19:40:18 UTC] [INFO    ] [STEP 086B]   angular   : legacy s_tau -0.23+/-0.19 | legacy s_theta -0.41+/-0.27 | signed s_theta -0.72+/-1.12
+[2026-12-13 19:40:21 UTC] [INFO    ] [STEP 086B]   boundary  : legacy s_tau -0.23+/-0.20 | legacy s_theta -0.22+/-0.32 | signed s_theta -0.40+/-1.16
+[2026-12-13 19:40:24 UTC] [INFO    ] [STEP 086B]   arc_epoch : legacy s_tau -0.22+/-0.19 | legacy s_theta -1.49+/-0.09 | signed s_theta -1.48+/-0.94
+[2026-12-13 19:40:27 UTC] [INFO    ] [STEP 086B]   null      : legacy s_tau -0.23+/-0.19 | legacy s_theta -1.61+/-0.53 | signed s_theta -1.24+/-1.41
+[2026-12-13 19:40:27 UTC] [INFO    ] [STEP 086B] Under pure noise (no mechanism), the step-086 positive-only estimator returns s_tau = -0.23 +/- 0.19 and s_theta = -1.61 +/- 0.53; the observed legacy values (s_tau = -0.233, s_theta = -2.03) sit inside the null distribution, and every injected mechanism returns the same s_tau ~ -0.2. The positive-only slopes therefore carry no discriminative information: both the 'flat => boundary' reading and the 'arc-epoch strongly excluded' reading in the v0.2 text were sign-selection artefacts. Withdrawn.
+[2026-12-13 19:40:27 UTC] [INFO    ] [STEP 086B] block 2: control-subtracted q-bin pattern test
+[2026-12-13 19:40:29 UTC] [INFO    ] [STEP 086B]   angular channel dres (deg): diff=[-4.02e-04 -5.84e-04  1.22e-05] +- [2.64e-03 6.89e-04 4.39e-05] | angular_constant: chi2=0.769 (p=0.681) null_zero: chi2=0.818 (p=0.845) boundary: chi2=0.015 (p=0.902) arc_epoch: chi2=0.091 (p=0.763)
+[2026-12-13 19:40:31 UTC] [INFO    ] [STEP 086B]   time channel dtau (yr): diff=[-4.84 14.22  2.71] +- [5.36 4.71 2.05] | angular_constant: chi2=7.751 (p=0.021) null_zero: chi2=11.697 (p=0.008) boundary: chi2=7.581 (p=0.006) arc_epoch: chi2=7.586 (p=0.006)
+[2026-12-13 19:40:31 UTC] [INFO    ] [STEP 086B] block 3: signed exponent fit with injection calibration
+[2026-12-13 19:40:33 UTC] [INFO    ] [STEP 086B]   angular   : predicted signed s_theta -0.72+/-1.13, observed -0.84 -> p = 0.926
+[2026-12-13 19:40:34 UTC] [INFO    ] [STEP 086B]   boundary  : predicted signed s_theta -0.36+/-1.16, observed -0.84 -> p = 0.735
+[2026-12-13 19:40:35 UTC] [INFO    ] [STEP 086B]   arc_epoch : predicted signed s_theta -1.48+/-0.94, observed -0.84 -> p = 0.268
+[2026-12-13 19:40:37 UTC] [INFO    ] [STEP 086B]   null      : predicted signed s_theta -1.24+/-1.44, observed -0.84 -> p = 0.752
+[2026-12-13 19:40:37 UTC] [INFO    ] [STEP 086B] block 4: dchi2 b-vs-angular=0.75 (x2.3 noise, x5 sample for 2sigma); b-vs-arc=0.08 (x7.3, x53)
+[2026-12-13 19:40:37 UTC] [INFO    ] [STEP 086B] Saving data: step_b51b_mechanism_forward_test.json
+[2026-12-13 19:40:37 UTC] [DEBUG   ] [STEP 086B]   Full path: /Users/matthewsmawfield/www/Temporal Equivalence Principle/TEP-9/results/step_b51b_mechanism_forward_test.json
+[2026-12-13 19:40:37 UTC] [INFO    ] [STEP 086B]   Output: step_b51b_mechanism_forward_test.json
+[2026-12-13 19:40:37 UTC] [INFO    ] [STEP 086B] Saving data: step_b51b_mechanism_pattern.png
+[2026-12-13 19:40:37 UTC] [DEBUG   ] [STEP 086B]   Full path: /Users/matthewsmawfield/www/Temporal Equivalence Principle/TEP-9/results/figures/supplementary/step_b51b_mechanism_pattern.png
+[2026-12-13 19:40:37 UTC] [INFO    ] [STEP 086B]   Output: step_b51b_mechanism_pattern.png
+[2026-12-13 19:40:37 UTC] [INFO    ] [STEP 086B] The corrected, noise-aware analysis weakly favours the boundary reading without decisively selecting it. (i) The legacy positive-only discriminator is withdrawn: injection shows it returns s_tau ~ -0.2 for every mechanism and for pure noise. (ii) The control-subtracted q-bin pattern in the angular channel rises with perihelion distance in the boundary direction (pattern chi2: boundary 0.015, arc-epoch 0.091, angular-constant 0.769); boundary is the best-fit mechanism but all three remain statistically acceptable at current noise (p > 0.6). (iii) The signed exponent fit gives s_theta = -0.84; injection calibration shows this value is consistent with all mechanisms and with pure noise (p = angular: 0.93, boundary: 0.73, arc_epoch: 0.27, null: 0.75). (iv) Arc-epoch absorption is now the least-favoured reading on both corrected tests but is no longer 'strongly excluded' -- the v0.2 exclusion was an artefact of the invalid estimator. (v) A factor ~2.3 noise reduction (~x5 sample) separates boundary from a constant angular systematic at 2 sigma.
+[2026-12-13 19:40:37 UTC] [INFO    ] [STEP 086B] 
+[2026-12-13 19:40:37 UTC] [INFO    ] [STEP 086B] ================================================================================
+[2026-12-13 19:40:37 UTC] [INFO    ] [STEP 086B] STEP SUMMARY: step_086b_controlled_mechanism_test
+[2026-12-13 19:40:37 UTC] [INFO    ] [STEP 086B] ================================================================================
+[2026-12-13 19:40:37 UTC] [INFO    ] [STEP 086B] Step Number: 086B
+[2026-12-13 19:40:37 UTC] [INFO    ] [STEP 086B] Status: SUCCESS
+[2026-12-13 19:40:37 UTC] [INFO    ] [STEP 086B] Duration: 22.92s
+[2026-12-13 19:40:37 UTC] [INFO    ] [STEP 086B] Log Records Emitted: 75
+[2026-12-13 19:40:37 UTC] [INFO    ] [STEP 086B] Output Files: 2
+[2026-12-13 19:40:37 UTC] [INFO    ] [STEP 086B] Log file: /Users/matthewsmawfield/www/Temporal Equivalence Principle/TEP-9/logs/step_086b_controlled_mechanism_test.log
+[2026-12-13 19:40:37 UTC] [INFO    ] [STEP 086B] 
+[2026-12-13 19:40:37 UTC] [INFO    ] [STEP 086B] Generated 2 output file(s):
+[2026-12-13 19:40:37 UTC] [INFO    ] [STEP 086B]   • step_b51b_mechanism_forward_test.json: 8.42 KB [sha256 17f9fe958899b559]
+[2026-12-13 19:40:37 UTC] [INFO    ] [STEP 086B]   • step_b51b_mechanism_pattern.png: 136.75 KB [sha256 1250101024f87e86]
+[2026-12-13 19:40:37 UTC] [INFO    ] [STEP 086B] 
+[2026-12-13 19:40:37 UTC] [INFO    ] [STEP 086B]   RESULT SNAPSHOT [step_b51b_mechanism_forward_test.json]:
+[2026-12-13 19:40:37 UTC] [INFO    ] [STEP 086B]     bins [n=3]
+[2026-12-13 19:40:37 UTC] [INFO    ] [STEP 086B]     sigma_bins.dres [n=3]: median=0.0013836837 min=0.00037526823 max=0.0062983743
+[2026-12-13 19:40:37 UTC] [INFO    ] [STEP 086B]     sigma_bins.dtau [n=3]: median=11.75864 min=6.613599 max=13.971639
+[2026-12-13 19:40:37 UTC] [INFO    ] [STEP 086B]     block1_legacy_invalidation:
+[2026-12-13 19:40:37 UTC] [INFO    ] [STEP 086B]       n_injections_per_mechanism = 2000
+[2026-12-13 19:40:37 UTC] [INFO    ] [STEP 086B]       observed_legacy_s_tau = -0.23334769
+[2026-12-13 19:40:37 UTC] [INFO    ] [STEP 086B]       observed_legacy_s_theta = -2.0318329
+[2026-12-13 19:40:37 UTC] [INFO    ] [STEP 086B]       verdict = Under pure noise (no mechanism), the step-086 positive-only estimator returns s_tau = -...
+[2026-12-13 19:40:37 UTC] [INFO    ] [STEP 086B]     block1_legacy_invalidation.injection.angular:
+[2026-12-13 19:40:37 UTC] [INFO    ] [STEP 086B]       true_s_theta = 0
+[2026-12-13 19:40:37 UTC] [INFO    ] [STEP 086B]       legacy_s_theta_median = -0.41156804
+[2026-12-13 19:40:37 UTC] [INFO    ] [STEP 086B]       legacy_s_theta_std = 0.27357575
+[2026-12-13 19:40:37 UTC] [INFO    ] [STEP 086B]       legacy_s_tau_median = -0.23339156
+[2026-12-13 19:40:37 UTC] [INFO    ] [STEP 086B]       legacy_s_tau_std = 0.19334507
+[2026-12-13 19:40:37 UTC] [INFO    ] [STEP 086B]       signed_s_theta_median = -0.72
+[2026-12-13 19:40:37 UTC] [INFO    ] [STEP 086B]       signed_s_theta_std = 1.1244778
+[2026-12-13 19:40:37 UTC] [INFO    ] [STEP 086B]     block1_legacy_invalidation.injection.boundary:
+[2026-12-13 19:40:37 UTC] [INFO    ] [STEP 086B]       true_s_theta = 0.5
+[2026-12-13 19:40:37 UTC] [INFO    ] [STEP 086B]       legacy_s_theta_median = -0.2174615
+[2026-12-13 19:40:37 UTC] [INFO    ] [STEP 086B]       legacy_s_theta_std = 0.32183198
+[2026-12-13 19:40:37 UTC] [INFO    ] [STEP 086B]       legacy_s_tau_median = -0.22623141
+[2026-12-13 19:40:37 UTC] [INFO    ] [STEP 086B]       legacy_s_tau_std = 0.19961168
+[2026-12-13 19:40:37 UTC] [INFO    ] [STEP 086B]       signed_s_theta_median = -0.4
+[2026-12-13 19:40:37 UTC] [INFO    ] [STEP 086B]       signed_s_theta_std = 1.1553712
+[2026-12-13 19:40:37 UTC] [INFO    ] [STEP 086B]     block1_legacy_invalidation.injection.arc_epoch:
+[2026-12-13 19:40:37 UTC] [INFO    ] [STEP 086B]       true_s_theta = -1.5
+[2026-12-13 19:40:37 UTC] [INFO    ] [STEP 086B]       legacy_s_theta_median = -1.4872467
+[2026-12-13 19:40:37 UTC] [INFO    ] [STEP 086B]       legacy_s_theta_std = 0.093529819
+[2026-12-13 19:40:37 UTC] [INFO    ] [STEP 086B]       legacy_s_tau_median = -0.22346807
+[2026-12-13 19:40:37 UTC] [INFO    ] [STEP 086B]       legacy_s_tau_std = 0.18942921
+[2026-12-13 19:40:37 UTC] [INFO    ] [STEP 086B]       signed_s_theta_median = -1.48
+[2026-12-13 19:40:37 UTC] [INFO    ] [STEP 086B]       signed_s_theta_std = 0.94057385
+[2026-12-13 19:40:37 UTC] [INFO    ] [STEP 086B]     block1_legacy_invalidation.injection.null:
+[2026-12-13 19:40:37 UTC] [INFO    ] [STEP 086B]       legacy_s_theta_median = -1.6144454
+[2026-12-13 19:40:37 UTC] [INFO    ] [STEP 086B]       legacy_s_theta_std = 0.52842607
+[2026-12-13 19:40:37 UTC] [INFO    ] [STEP 086B]       legacy_s_tau_median = -0.23283326
+[2026-12-13 19:40:37 UTC] [INFO    ] [STEP 086B]       legacy_s_tau_std = 0.19286625
+[2026-12-13 19:40:37 UTC] [INFO    ] [STEP 086B]       signed_s_theta_median = -1.24
+[2026-12-13 19:40:37 UTC] [INFO    ] [STEP 086B]       signed_s_theta_std = 1.4138807
+[2026-12-13 19:40:37 UTC] [INFO    ] [STEP 086B]     block2_pattern_test.angular_channel:
+[2026-12-13 19:40:37 UTC] [INFO    ] [STEP 086B]       label = angular channel dres (deg)
+[2026-12-13 19:40:37 UTC] [INFO    ] [STEP 086B]     block2_pattern_test.angular_channel.bins [n=3]
+[2026-12-13 19:40:37 UTC] [INFO    ] [STEP 086B]     block2_pattern_test.angular_channel.bin_centers_q [n=3]: median=1.6308 min=1.0205395 max=5.1337295
+[2026-12-13 19:40:37 UTC] [INFO    ] [STEP 086B]     block2_pattern_test.angular_channel.n_in [n=3]: median=15 min=9 max=51
+[2026-12-13 19:40:37 UTC] [INFO    ] [STEP 086B]     block2_pattern_test.angular_channel.n_out [n=3]: median=27 min=18 max=109
+[2026-12-13 19:40:37 UTC] [INFO    ] [STEP 086B]     block2_pattern_test.angular_channel.median_diff [n=3]: median=-0.00040197139 min=-0.0005838525 max=1.2212751e-05
+[2026-12-13 19:40:37 UTC] [INFO    ] [STEP 086B]     block2_pattern_test.angular_channel.sigma [n=3]: median=0.00068921783 min=4.391717e-05 max=0.0026440019
+[2026-12-13 19:40:37 UTC] [INFO    ] [STEP 086B]     block2_pattern_test.angular_channel.cov [n=3]
+[2026-12-13 19:40:37 UTC] [INFO    ] [STEP 086B]     block2_pattern_test.angular_channel.fits.angular_constant:
+[2026-12-13 19:40:37 UTC] [INFO    ] [STEP 086B]       chi2 = 0.76917679
+[2026-12-13 19:40:37 UTC] [INFO    ] [STEP 086B]       dof = 2
+[2026-12-13 19:40:37 UTC] [INFO    ] [STEP 086B]       p = 0.68073077
+[2026-12-13 19:40:37 UTC] [INFO    ] [STEP 086B]     block2_pattern_test.angular_channel.fits.null_zero:
+[2026-12-13 19:40:37 UTC] [INFO    ] [STEP 086B]       chi2 = 0.81806331
+[2026-12-13 19:40:37 UTC] [INFO    ] [STEP 086B]       dof = 3
+[2026-12-13 19:40:37 UTC] [INFO    ] [STEP 086B]       p = 0.84514183
+[2026-12-13 19:40:37 UTC] [INFO    ] [STEP 086B]       ... (snapshot truncated; full values in JSON)
+[2026-12-13 19:40:37 UTC] [INFO    ] [STEP 086B] ================================================================================
+[2026-12-13 19:40:37 UTC] [INFO    ] [STEP 086B] STEP 086B COMPLETE: SUCCESS
+[2026-12-13 19:40:37 UTC] [INFO    ] [STEP 086B] Provenance data saved to /Users/matthewsmawfield/www/Temporal Equivalence Principle/TEP-9/results/provenance/step_086b_controlled_mechanism_test_provenance.json
+[2026-12-13 19:40:37 UTC] [INFO    ] [STEP 086B] 
+[2026-12-13 19:40:37 UTC] [INFO    ] [STEP 086B] ================================================================================
+[2026-12-13 19:40:37 UTC] [INFO    ] [STEP 086B] EXECUTIVE SUMMARY
+[2026-12-13 19:40:37 UTC] [INFO    ] [STEP 086B] ================================================================================
+[2026-12-13 19:40:37 UTC] [INFO    ] [STEP 086B] Step: step_086b_controlled_mechanism_test (Step 086B)
+[2026-12-13 19:40:37 UTC] [INFO    ] [STEP 086B] Status: SUCCESS
+[2026-12-13 19:40:37 UTC] [INFO    ] [STEP 086B] Duration: 22.92s
+[2026-12-13 19:40:37 UTC] [INFO    ] [STEP 086B] Log Records: 144
+[2026-12-13 19:40:37 UTC] [INFO    ] [STEP 086B] Output Files: 2
+[2026-12-13 19:40:37 UTC] [INFO    ] [STEP 086B] Key Outputs:
+[2026-12-13 19:40:37 UTC] [INFO    ] [STEP 086B]   - step_b51b_mechanism_forward_test.json (8.42 KB)
+[2026-12-13 19:40:37 UTC] [INFO    ] [STEP 086B]   - step_b51b_mechanism_pattern.png (136.75 KB)
+[2026-12-13 19:40:37 UTC] [INFO    ] [STEP 086B] ================================================================================

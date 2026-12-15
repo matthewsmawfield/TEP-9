@@ -20,7 +20,7 @@ Reproduction policy
    interface is a sessioned search application; if a live export is
    returned it is written with full provenance.
 2. If the live endpoint is unreachable or returns a non-table page,
-   the versioned archival snapshots staged in data/raw/code/ are
+   any archival snapshots already staged in data/raw/code/ are
    adopted.  Their SHA-256 hashes are recorded and logged loudly so
    provenance is never ambiguous.  These snapshots are the published
    catalogue content, not synthetic data.

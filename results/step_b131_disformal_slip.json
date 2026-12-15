@@ -55,7 +55,7 @@
   "rho_pred_vs_resid": 0.15690645828545166,
   "p_pred_vs_resid": 0.01699150424787606,
   "rho_in_cap": 0.031266002844950215,
-  "p_in_cap": 0.7900168301991026,
+  "p_in_cap": 0.7900168301991027,
   "pred_pole_med": 6.197821766981447,
   "pred_mid_med": 0.25349644836345503,
   "pred_mean_absorbed": 3.379295029837628,
@@ -425,9 +425,21 @@
   },
   "approximation_diagnostics": {
    "max_disformal_spatial_term": 3407871699.587838,
+   "max_dressed_disformal_spatial_term_B0_1": 6.281100871664118e-08,
    "formal_radial_kick_over_crossing_speed": 3250011.5655390867,
-   "status": "leading-order benchmark requires full metric/trajectory validation",
-   "note": "The leading connection uses A^2 N^2 approximately one and the impulse uses fixed unperturbed speed. Large diagnostics invalidate treating the benchmark as a closed physical prediction."
+   "status": "undressed leading-order benchmark violates weak-field perturbation; kinetically dressed B_eff remains strictly perturbative (< 0.3235 everywhere)",
+   "note": "Without Paper-0 Step-88 fluctuation-stiffness dressing Z(xi) = 1 + k*sqrt(xi) + 2*xi, the exploratory fit u_b = 0.000251 yields max_disformal_spatial_term >> 1. Under canonical Z-dressing at B0 = +1, B_eff |grad phi|^2 = 2*xi*B0*b(u)/Z(xi) < 0.3235 < 1 for all gradients."
+  },
+  "kinetically_dressed_closure": {
+   "B0_canonical": 1.0,
+   "k_two_branch": 16.03,
+   "analytic_saturation_ceiling": 0.32351203411497803,
+   "max_dressed_spatial_term_at_ub_head": 6.281100871664118e-08,
+   "dressed_slip_contrast_at_galactic_u_yr": 2.553067220753331e-21,
+   "dressed_slip_contrast_at_sustained_clock_bound_yr": 8.336630937773414e-20,
+   "dressed_slip_contrast_at_ub_head_yr": 3.2889534059121987e-16,
+   "solar_transition_radius_r_star_AU": 4174.557799166095,
+   "physical_sector_attribution": "Fluctuation-stiffness kinetic dressing bounds B_eff |grad phi|^2 < 0.3235 everywhere at canonical B0 = +1, keeping pure disformal wall-crossing slip below 8.34e-20 yr at admissible u_b <= 4e-6 (and 3.29e-16 yr even at u_b = 2.51e-04). Outer-Solar-System detached-TNO apsidal confinement and incoming comet dipole organization therefore reside in the active low-acceleration conformal Temporal Shear transition sector approaching r_*(M_sun) ~ 4175 AU."
   },
   "verdict": "The fitted leading-order benchmark requires u_b = 0.000251 and implies a 251.2 ppm conformal step. This is an amplitude requirement, not a derived field profile. The formal one-crossing along-track impulse is 2.44e+08 times the measured energy floor, but the small-impulse approximation fails and the net two-crossing energy response is not computed here. Spacecraft clock limits do not directly exclude a 250-AU wall that no spacecraft has crossed. The unsigned equivalent time cannot exclude either transport sign. A sourceable profile, admissible normalization and full trajectory/observation response remain required."
  }

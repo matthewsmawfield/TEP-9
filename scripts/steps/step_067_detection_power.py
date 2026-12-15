@@ -94,19 +94,41 @@ ALPHAS = [0.05, 0.01, 0.001]
 # C1: cap-fraction channel
 # ------------------------------------------------------------------
 
+from scipy.stats import binom
+
+
+def valid_kcrit(n, p0, alpha):
+    """Smallest rejection count k (reject when X >= k) whose EXACT null
+    size is at most alpha for a discrete Binomial(n, p0).
+
+    binom.isf(alpha, n, p0) alone is off by one count for the intended
+    rejection region: rejecting at X >= isf generally has size > alpha
+    (issues.md #105)."""
+    k = int(binom.isf(alpha, n, p0))
+    while k > 0 and binom.sf(k - 2, n, p0) <= alpha:
+        k -= 1
+    while binom.sf(k - 1, n, p0) > alpha:
+        k += 1
+    return k
+
+
+def exact_test(n, p0, p1, alpha):
+    """Return (k, size, power) for the valid exact one-sided test."""
+    k = valid_kcrit(n, p0, alpha)
+    size = float(binom.sf(k - 1, n, p0))
+    power = float(binom.sf(k - 1, n, p1))
+    return k, size, power
+
+
 c1 = {}
 for N in N_GRID:
-    k_crit = {a: int(np.quantile(rng.binomial(N, P_FP, 200000), 1 - a)) + 1
-              for a in ALPHAS}
-    # exact critical counts via binomial survival function
-    from scipy.stats import binom
-    k_crit = {a: int(binom.isf(a, N, P_FP)) for a in ALPHAS}
-    pw = {a: float(1 - binom.cdf(k - 1, N, P_WALL)) for a, k in k_crit.items()}
+    kt = {a: exact_test(N, P_FP, P_WALL, a) for a in ALPHAS}
     # expected sigma separation: difference in proportions / joint sigma
     sd = math.sqrt(P_WALL * (1 - P_WALL) / N + P_FP * (1 - P_FP) / N)
     z = (P_WALL - P_FP) / sd
-    c1[N] = {"k_crit": {str(a): k for a, k in k_crit.items()},
-             "power": {str(a): pw[a] for a in ALPHAS},
+    c1[N] = {"k_crit": {str(a): kt[a][0] for a in ALPHAS},
+             "exact_size": {str(a): kt[a][1] for a in ALPHAS},
+             "power": {str(a): kt[a][2] for a in ALPHAS},
              "z_sep": float(z)}
 
 def N_for(power_target, alpha, chan):
@@ -116,13 +138,17 @@ def N_for(power_target, alpha, chan):
     return None
 
 
-def N_exact_binom(power_target, alpha):
-    """Smallest n whose exact one-sided binomial cap-fraction test
-    reaches power_target -- no N_GRID rounding."""
+def N_exact_binom(power_target, alpha, p0=None, p1=None):
+    """Smallest n whose exact one-sided binomial cap-fraction test, with a
+    critical count whose achieved null size is genuinely <= alpha, reaches
+    power_target -- no N_GRID rounding (issues.md #105)."""
+    p0 = P_FP if p0 is None else p0
+    p1 = P_WALL if p1 is None else p1
     for n in range(1, 600):
-        kc = int(binom.isf(alpha, n, P_FP))
-        if float(binom.sf(kc - 1, n, P_WALL)) >= power_target:
-            return n
+        kc, size, pw = exact_test(n, p0, p1, alpha)
+        if pw >= power_target:
+            return {"n": n, "k_crit": kc, "exact_size": size, "power": pw,
+                    "p0": p0, "p1": p1}
     return None
 
 # ------------------------------------------------------------------
@@ -213,8 +239,21 @@ res = {
         "C1_95pct_at_1pct":   N_exact_binom(0.95, 0.01),
         "C1_95pct_at_0p1pct": N_exact_binom(0.95, 0.001),
         "note": "smallest n giving >=95 per cent power on the exact "
-                "one-sided binomial cap-fraction test; the N_needed "
-                "grid values above round up to the N_GRID mesh"},
+                "one-sided binomial cap-fraction test, using a critical "
+                "count whose achieved exact null size is <= alpha "
+                "(issues.md #105); each entry archives n, k_crit, the "
+                "achieved exact size, and the achieved power. The "
+                "N_needed grid values above round up to the N_GRID mesh"},
+    "N_exact_C1_robustness": {
+        "note": "required n for >=95 per cent power over plausible rate "
+                "uncertainty: footprint p0 in {0.40, 0.42, 0.44}, mixture "
+                "p1 in {0.57, 0.59, 0.61}",
+        "grid": {
+            f"p0={p0}_p1={p1}": {
+                str(a): N_exact_binom(0.95, a, p0=p0, p1=p1)
+                for a in ALPHAS}
+            for p0 in (0.40, 0.42, 0.44) for p1 in (0.57, 0.59, 0.61)},
+    },
 }
 
 out = str(RESULTS / "step_b32_detection_power.json")

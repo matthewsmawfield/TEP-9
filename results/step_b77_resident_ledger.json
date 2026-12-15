@@ -1,6 +1,6 @@
 {
  "step": "step_113_resident_ledger",
- "description": "Three-survey resident ledger: SBDB secure detached, DES detached, and OSSOS 'det' cohorts scored identically against the pre-declared axis and each cohort's own footprint baseline; Fisher combination, deduplicated union, and in-cap direction concordance.",
+ "description": "Three-survey resident ledger: SBDB secure detached, DES detached, and OSSOS 'det' cohorts scored identically against the pre-declared axis and each cohort's own footprint baseline; deduplicated boundary-resident union (primary), object-preserving correlated MC calibration, disjoint-membership audit, and in-cap direction concordance.",
  "inputs": [
   "data/raw/sbdb/sbdb_outer_ss.json",
   "data/raw/des/y6_des_tnos_color.fits",
@@ -23,6 +23,7 @@
    "baseline": 0.4172989347836771,
    "lam_kind": "designation-proxy",
    "p_vs_baseline": 0.01513127539005121,
+   "p_poisson_binomial": 0.004902727537294597,
    "p_vs_uniform": 0.00040324546682636467,
    "R_varpi": 0.33155293029838523,
    "mean_varpi": 49.13098145859292,
@@ -39,6 +40,7 @@
    "baseline": 0.5524732644369246,
    "lam_kind": "designation-proxy",
    "p_vs_baseline": 0.029406239792203647,
+   "p_poisson_binomial": 0.025672144969743203,
    "p_vs_uniform": 0.0001159902516152159,
    "R_varpi": 0.7453429043407505,
    "mean_varpi": 23.291436194255446,
@@ -55,6 +57,7 @@
    "baseline": 0.40145562887928893,
    "lam_kind": "exact discovery astrometry",
    "p_vs_baseline": 0.4871343025785241,
+   "p_poisson_binomial": 0.5005330852217089,
    "p_vs_uniform": 0.20271923012830806,
    "R_varpi": 0.10837109411160556,
    "mean_varpi": 329.12231988314545,
@@ -89,6 +92,7 @@
   "frac_in": 0.5131578947368421,
   "baseline": 0.41142687448207177,
   "p_vs_baseline": 0.046804888944117294,
+  "p_poisson_binomial": 0.0160934018251448,
   "p_vs_uniform": 0.0009118894111433583,
   "note": "each distinct object counted once; baseline assigned by primary survey (OSSOS > DES > SBDB precedence); mixes interior and boundary-resident orbits -- descriptive only"
  },
@@ -98,19 +102,61 @@
   "frac_in": 0.574468085106383,
   "baseline": 0.41504830718374014,
   "p_vs_baseline": 0.01994307382136938,
+  "p_poisson_binomial": 0.00710282866273312,
   "p_vs_uniform": 0.0005859514440416356,
   "note": "deduplicated union restricted to boundary residents (a>150 AU): the population on which the resident anomaly is defined; baseline assigned by primary survey (OSSOS > DES > SBDB precedence)"
  },
  "combined": {
-  "fisher_X2": 16.873510534443312,
-  "fisher_p": 0.009759527611572213,
-  "fisher_p_vs_uniform": 1.802625955204268e-06,
+  "primary_inferential_statistic": "union_boundary_resident",
+  "primary_n": 47,
+  "primary_n_in": 27,
+  "primary_p_vs_baseline": 0.01994307382136938,
+  "primary_p_poisson_binomial": 0.00710282866273312,
+  "overlap_calibrated_joint": {
+   "T_stat": 19.462271680327724,
+   "p_calibrated_mc": 0.0043399132017359655,
+   "n_mc": 50000,
+   "method": "object-preserving correlated Monte Carlo (each distinct TNO drawn once and propagated to all containing surveys)"
+  },
+  "disjoint_breakdown": {
+   "sbdb_des_shared": {
+    "n": 14,
+    "n_in_sbdb": 12,
+    "n_in_des": 12,
+    "median_abs_dvarpi_deg": 0.24941185000000132,
+    "role": "independent-selection and independent-orbit-fitting robustness audit on shared bodies"
+   },
+   "sbdb_minus_des": {
+    "n": 30,
+    "n_in": 14,
+    "frac_in": 0.4666666666666667,
+    "baseline": 0.35730050858041745,
+    "p_vs_baseline": 0.14497816213456075,
+    "p_poisson_binomial": 0.0941809154443214,
+    "p_vs_uniform": 0.08977091541745613
+   },
+   "des_minus_sbdb": {
+    "n": 2,
+    "n_in": 1,
+    "names": [
+     "2013 RC156",
+     "2015 UN105"
+    ]
+   },
+   "ossos_boundary_unique": {
+    "n": 1,
+    "n_in": 0,
+    "names": [
+     "2013 GP136"
+    ]
+   }
+  },
   "incap_direction_concordance": {
    "R": 0.9908151986236589,
-   "p": 0.06014699265036748,
+   "p": 0.06384680765961702,
    "note": "R of the three surveys' in-cap mean varpi directions against the null of three directions drawn uniformly inside the cap"
   },
-  "interpretation": "two detections against own-footprint baselines (SBDB, DES) plus one selection-function bound (OSSOS interior-detached cohort); Fisher combination is dominated by the detection cohorts -- reported transparently, not as a three-fold replication"
+  "interpretation": "Primary inference rests on the deduplicated boundary-resident union (a > 150 AU, each distinct TNO counted once). Because DES shares 14/16 bodies with SBDB, naive chi-square Fisher combination is invalid and is replaced by the deduplicated union test plus an object-preserving correlated Monte Carlo calibration of the multi-cohort statistic; DES serves as an independent-selection and independent-orbit-fitting robustness audit (median |Delta varpi| = 0.25 deg on shared objects)."
  },
- "caveat": "The OSSOS 'det' class median semimajor axis is ~60 AU -- inside the ~150 AU boundary -- so its baseline-consistency is the expected selectivity outcome, not a failed replication.  The Fisher combination should be read as 'two detections + one bound', not three detections."
+ "caveat": "The OSSOS 'det' class median semimajor axis is ~60 AU -- inside the ~150 AU boundary -- so its baseline-consistency is the expected selectivity outcome, not a failed replication. Because DES shares 14/16 bodies with SBDB, primary inference uses the deduplicated boundary-resident union and object-preserving correlated MC calibration rather than an independent chi-square Fisher combination."
 }
