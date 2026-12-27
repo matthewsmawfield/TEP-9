@@ -4,8 +4,8 @@
 ![Temporal Equivalence Principle: A Proper-Time Domain Boundary in the Outer Solar System](./site/public/image.webp)
 
 **Author:** Matthew Lukin Smawfield  
-**Version:** v0.3 (Addis Ababa)  
-**First published:** 30 September 2026 · **Last updated:** 15 December 2026
+**Version:** v0.4 (Addis Ababa)  
+**First published:** 30 September 2026 · **Last updated:** 27 December 2026
 **Status:** Preprint  
 **DOI:** [10.5281/zenodo.22858190](https://doi.org/10.5281/zenodo.22858190)  
 **Website:** [https://mlsmawfield.com/tep/9/](https://mlsmawfield.com/tep/9/)  

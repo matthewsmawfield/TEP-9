@@ -191,6 +191,7 @@ def process_pdf_with_metadata(pdf_path: Path):
     writer.add_metadata({
         '/Title': manifest['title'],
         '/Author': manifest['author'],
+        '/Creator': manifest['author'],
         '/Subject': 'Outer-Solar-System catalogue tests and TEP domain-boundary hypothesis',
         '/Keywords': 'TEP, trans-Neptunian objects, comet orbits, spatial selection, numerical audit',
     })
