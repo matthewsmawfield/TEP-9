@@ -212,7 +212,14 @@ class HTMLToMarkdownConverter {
             for (const section of sections) {
                 const componentPath = path.join(__dirname, 'components', section.file);
                 if (fs.existsSync(componentPath)) {
-                    const html = renderClaims(fs.readFileSync(componentPath, 'utf8'));
+                    let html = renderClaims(fs.readFileSync(componentPath, 'utf8'));
+                    // Convert injected scientific-notation HTML superscripts (e.g., 2×10<sup>-3</sup>) to LaTeX math
+                    html = html.replace(/([+-]?\d+(?:\.\d+)?)\s*(?:×|&times;)\s*10<sup[^>]*>([^<]+)<\/sup>/gi, (_, m, e) => `$${m}\\times 10^{${e.replace(/−/g, '-')}}$`);
+                    html = html.replace(/10<sup[^>]*>([^<]+)<\/sup>/gi, (_, e) => `$10^{${e.replace(/−/g, '-')}}$`);
+                    // Fuse adjacent inline math spans produced when a claim follows $p=$ or $\sim$
+                    for (let pass = 0; pass < 3; pass++) {
+                        html = html.replace(/(?<!\$)\$([^$\n]+)\$(?!\$)(?<!\$)\$([^$\n]+)\$(?!\$)/g, (_, a, b) => `$${a.trimEnd()} ${b.trimStart()}$`);
+                    }
                     allHtml += `\n<!-- SECTION: ${section.title} -->\n${html}\n`;
                     console.log(`  ✓ ${section.file} (${(html.length / 1024).toFixed(1)} KB)`);
                 } else {
